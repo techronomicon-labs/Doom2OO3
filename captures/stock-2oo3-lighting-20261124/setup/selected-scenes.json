@@ -1,0 +1,782 @@
+{
+  "DoomII": {
+    "MAP01": [
+      {
+        "x": -103,
+        "y": 1050,
+        "yaw": 90,
+        "pitch": 6,
+        "label": "Guards on the Entryway steps",
+        "flashlight": true,
+        "scout_number": 2,
+        "map_title": "Entryway"
+      },
+      {
+        "x": 381,
+        "y": 1110,
+        "yaw": 90,
+        "pitch": -14,
+        "label": "Fluorescent corridor",
+        "flashlight": false,
+        "scout_number": 1,
+        "map_title": "Entryway"
+      }
+    ],
+    "MAP02": [
+      {
+        "x": 1152,
+        "y": 1488,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Guard in the stone corridor",
+        "flashlight": true,
+        "scout_number": 2,
+        "map_title": "Underhalls"
+      }
+    ],
+    "MAP03": [
+      {
+        "x": 3222,
+        "y": 3440,
+        "yaw": 7.0,
+        "pitch": -5.24,
+        "label": "Blue and green torches over the causeway",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "The Gantlet"
+      }
+    ],
+    "MAP04": [
+      {
+        "x": -979,
+        "y": 352,
+        "yaw": 7.0,
+        "pitch": 3.48,
+        "label": "Imp and armor bonuses by the grate",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "The Focus"
+      }
+    ],
+    "MAP05": [
+      {
+        "x": 384,
+        "y": -144,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Imp in the riveted passage",
+        "flashlight": true,
+        "scout_number": 2,
+        "map_title": "The Waste Tunnels"
+      },
+      {
+        "x": 242,
+        "y": 142,
+        "yaw": 99,
+        "pitch": -14,
+        "label": "Red torch against stone",
+        "flashlight": false,
+        "scout_number": 1,
+        "map_title": "The Waste Tunnels"
+      }
+    ],
+    "MAP06": [
+      {
+        "x": 1184,
+        "y": 854,
+        "yaw": 277.0,
+        "pitch": -6.19,
+        "label": "Blue tech lamp at the junction",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "The Crusher"
+      }
+    ],
+    "MAP07": [
+      {
+        "x": 243,
+        "y": -195,
+        "yaw": 306.97,
+        "pitch": -0.79,
+        "label": "Arachnotron in the arena approach",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "Dead Simple"
+      }
+    ],
+    "MAP08": [
+      {
+        "x": 1229,
+        "y": 2016,
+        "yaw": 7.0,
+        "pitch": -10.83,
+        "label": "Cyberdemon in the bloodstained hall",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "Tricks and Traps"
+      }
+    ],
+    "MAP09": [
+      {
+        "x": 454,
+        "y": 960,
+        "yaw": 187.0,
+        "pitch": -6.87,
+        "label": "Blue torch between concrete pillars",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "The Pit"
+      }
+    ],
+    "MAP10": [
+      {
+        "x": -1261,
+        "y": -1696,
+        "yaw": 187.0,
+        "pitch": -10.83,
+        "label": "Cyberdemon in the dark yard",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "Refueling Base"
+      },
+      {
+        "x": -608,
+        "y": -800,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Imp caught on the stone floor",
+        "flashlight": true,
+        "scout_number": 2,
+        "map_title": "Refueling Base"
+      }
+    ],
+    "MAP11": [
+      {
+        "x": 1552,
+        "y": 1370,
+        "yaw": 277.0,
+        "pitch": -5.24,
+        "label": "Green torch reflections at the pillars",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "'O' of Destruction!"
+      }
+    ],
+    "MAP12": [
+      {
+        "x": 653,
+        "y": 2019,
+        "yaw": 157.03,
+        "pitch": -5.24,
+        "label": "Green torches along the factory wall",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "The Factory"
+      },
+      {
+        "x": 1280,
+        "y": 1344,
+        "yaw": 90,
+        "pitch": 4.0,
+        "label": "Imp in the red machinery bay",
+        "flashlight": true,
+        "scout_number": 2,
+        "map_title": "The Factory"
+      }
+    ],
+    "MAP13": [
+      {
+        "x": 1536,
+        "y": -1088,
+        "yaw": 270,
+        "pitch": 4.0,
+        "label": "Cacodemon over the blue pool",
+        "flashlight": true,
+        "scout_number": 2,
+        "map_title": "Downtown"
+      },
+      {
+        "x": -547,
+        "y": -1267,
+        "yaw": 216.97,
+        "pitch": -16.84,
+        "label": "Cacodemons in the dark tower",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "Downtown"
+      }
+    ],
+    "MAP14": [
+      {
+        "x": 227,
+        "y": 45,
+        "yaw": 306.97,
+        "pitch": -5.24,
+        "label": "Guard crossing the torchlit courtyard",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "The Inmost Dens"
+      },
+      {
+        "x": 285,
+        "y": 252,
+        "yaw": 162,
+        "pitch": -38,
+        "label": "Red torch on the high stone ledge",
+        "flashlight": false,
+        "scout_number": 1,
+        "map_title": "The Inmost Dens"
+      }
+    ],
+    "MAP15": [
+      {
+        "x": 1597,
+        "y": -3187,
+        "yaw": 247.03,
+        "pitch": -5.24,
+        "label": "Blue torch and imps along the timber walkway",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "Industrial Zone"
+      }
+    ],
+    "MAP16": [
+      {
+        "x": 271,
+        "y": 335,
+        "yaw": 45,
+        "pitch": 2,
+        "label": "Green torch on the raised ledge",
+        "flashlight": false,
+        "scout_number": 1,
+        "map_title": "Suburbs"
+      }
+    ],
+    "MAP17": [
+      {
+        "x": -1216,
+        "y": -3360,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Imps in the lit metal bay",
+        "flashlight": true,
+        "scout_number": 2,
+        "map_title": "Tenements"
+      }
+    ],
+    "MAP18": [
+      {
+        "x": -1565,
+        "y": -1107,
+        "yaw": 337.03,
+        "pitch": 1.84,
+        "label": "Imps massed on the causeway",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "The Courtyard"
+      },
+      {
+        "x": 1488,
+        "y": -304,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Demons in the enclosed hall",
+        "flashlight": true,
+        "scout_number": 2,
+        "map_title": "The Courtyard"
+      }
+    ],
+    "MAP19": [
+      {
+        "x": -707,
+        "y": 1875,
+        "yaw": 157.03,
+        "pitch": -0.26,
+        "label": "Blue torch reflections across the pool",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "The Citadel"
+      }
+    ],
+    "MAP20": [
+      {
+        "x": 2170,
+        "y": -3776,
+        "yaw": 7.0,
+        "pitch": -6.87,
+        "label": "Guard beside the torchlit gate",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "Gotcha!"
+      }
+    ],
+    "MAP21": [
+      {
+        "x": 3126,
+        "y": 3884,
+        "yaw": 66.89,
+        "pitch": 3.48,
+        "label": "Imps beside the glowing barrel",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "Nirvana"
+      }
+    ],
+    "MAP22": [
+      {
+        "x": -499,
+        "y": -19,
+        "yaw": 247.03,
+        "pitch": -11.41,
+        "label": "Red and green torch niches",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "The Catacombs"
+      }
+    ],
+    "MAP23": [
+      {
+        "x": -489,
+        "y": 1915,
+        "yaw": 119,
+        "pitch": 2,
+        "label": "Burning barrels and a Cacodemon",
+        "flashlight": false,
+        "scout_number": 1,
+        "map_title": "Barrels O' Fun"
+      }
+    ],
+    "MAP24": [
+      {
+        "x": -1980,
+        "y": -2790,
+        "yaw": 217.11,
+        "pitch": 4.47,
+        "label": "Platforms over the blue chasm",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "The Chasm"
+      }
+    ],
+    "MAP25": [
+      {
+        "x": 1875,
+        "y": 1661,
+        "yaw": 337.03,
+        "pitch": -5.24,
+        "label": "Red torches around the cavern",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "Bloodfalls"
+      },
+      {
+        "x": 1056,
+        "y": -2464,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Pain Elemental above the pool",
+        "flashlight": true,
+        "scout_number": 2,
+        "map_title": "Bloodfalls"
+      }
+    ],
+    "MAP26": [
+      {
+        "x": -288,
+        "y": 86,
+        "yaw": 277.0,
+        "pitch": -2.07,
+        "label": "Mancubus on the mine ledge",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "The Abandoned Mines"
+      }
+    ],
+    "MAP27": [
+      {
+        "x": 470,
+        "y": -2064,
+        "yaw": 7.0,
+        "pitch": -5.24,
+        "label": "Imp in the torchlit library",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "Monster Condo"
+      }
+    ],
+    "MAP28": [
+      {
+        "x": 175,
+        "y": -81,
+        "yaw": 45,
+        "pitch": -6,
+        "label": "Torches along the rough stone arches",
+        "flashlight": false,
+        "scout_number": 1,
+        "map_title": "The Spirit World"
+      }
+    ],
+    "MAP29": [
+      {
+        "x": 323,
+        "y": 563,
+        "yaw": 67.03,
+        "pitch": -9.38,
+        "label": "Imp at the torchlit bridge",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "The Living End"
+      },
+      {
+        "x": 1155,
+        "y": 363,
+        "yaw": 239,
+        "pitch": 2,
+        "label": "Torch and ribbed steel door",
+        "flashlight": false,
+        "scout_number": 1,
+        "map_title": "The Living End"
+      }
+    ],
+    "MAP30": [
+      {
+        "x": 2880,
+        "y": 720,
+        "yaw": 90,
+        "pitch": -31,
+        "label": "Icon of Sin across the arena",
+        "flashlight": true,
+        "scout_number": 1,
+        "map_title": "Icon of Sin"
+      },
+      {
+        "x": 2848,
+        "y": -928,
+        "yaw": 90,
+        "pitch": 3,
+        "label": "Armory beneath the stone arches",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "Icon of Sin"
+      }
+    ],
+    "MAP31": [
+      {
+        "x": -3940,
+        "y": 3450,
+        "yaw": 336.89,
+        "pitch": -9.87,
+        "label": "Green torch in the Wolfenstein hall",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "Wolfenstein"
+      },
+      {
+        "x": 1643,
+        "y": -1275,
+        "yaw": 236,
+        "pitch": -8,
+        "label": "Red and blue fire wall",
+        "flashlight": false,
+        "scout_number": 1,
+        "map_title": "Wolfenstein"
+      }
+    ],
+    "MAP32": [
+      {
+        "x": 208,
+        "y": 3795,
+        "yaw": 216.96,
+        "pitch": -6.87,
+        "label": "Blue torch at the brick crossroads",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "Grosse"
+      },
+      {
+        "x": 544,
+        "y": 7040,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Cyberdemon in the boss room",
+        "flashlight": true,
+        "scout_number": 2,
+        "map_title": "Grosse"
+      }
+    ]
+  },
+  "DBP50": {
+    "MAP01": [
+      {
+        "x": -2883,
+        "y": 3539,
+        "yaw": 157.03,
+        "pitch": 1.05,
+        "label": "Revenant and guards behind the fence",
+        "flashlight": true,
+        "scout_number": 1,
+        "map_title": "The Passage"
+      }
+    ],
+    "MAP02": [
+      {
+        "x": -653,
+        "y": 1629,
+        "yaw": 306.97,
+        "pitch": 3.15,
+        "label": "Barrel fire beside the subway grate",
+        "flashlight": true,
+        "scout_number": 2,
+        "map_title": "Nothing But Flowers"
+      }
+    ],
+    "MAP03": [
+      {
+        "x": 5220,
+        "y": -6790,
+        "yaw": 217.11,
+        "pitch": 0.5,
+        "label": "Arachnotron in the overgrown street",
+        "flashlight": true,
+        "scout_number": 1,
+        "map_title": "Concrete Jungle"
+      },
+      {
+        "x": 4064,
+        "y": -6074,
+        "yaw": 97.0,
+        "pitch": -0.53,
+        "label": "Baron in the ivy-lined courtyard",
+        "flashlight": true,
+        "scout_number": 2,
+        "map_title": "Concrete Jungle"
+      }
+    ],
+    "MAP04": [
+      {
+        "x": 192,
+        "y": -318,
+        "yaw": 37.11,
+        "pitch": 1.99,
+        "label": "Guards around a burning barrel",
+        "flashlight": true,
+        "scout_number": 2,
+        "map_title": "UrbEx"
+      },
+      {
+        "x": 929,
+        "y": 62,
+        "yaw": 0,
+        "pitch": 4.0,
+        "label": "Guard at the head of the metal stairs",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "UrbEx"
+      }
+    ],
+    "MAP05": [
+      {
+        "x": 3837,
+        "y": -4240,
+        "yaw": 67.04,
+        "pitch": -0.35,
+        "label": "Hell knights emerging from the dark",
+        "flashlight": true,
+        "scout_number": 1,
+        "map_title": "Lush"
+      },
+      {
+        "x": 6480,
+        "y": -5888,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Guard on the mossy balcony",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "Lush"
+      }
+    ],
+    "MAP06": [
+      {
+        "x": -531,
+        "y": 1024,
+        "yaw": 7.0,
+        "pitch": 1.99,
+        "label": "Burning barrel in the service yard",
+        "flashlight": true,
+        "scout_number": 2,
+        "map_title": "Growing Cadenza"
+      },
+      {
+        "x": -587,
+        "y": -72,
+        "yaw": 30.0,
+        "pitch": 4.0,
+        "label": "Guard in the glossy tiled room",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "Growing Cadenza"
+      }
+    ],
+    "MAP07": [
+      {
+        "x": -952,
+        "y": 566,
+        "yaw": 97.0,
+        "pitch": 1.05,
+        "label": "Guard by the specials board",
+        "flashlight": true,
+        "scout_number": 1,
+        "map_title": "Green Day at the Dump"
+      },
+      {
+        "x": -1048,
+        "y": 656,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Hell knights behind the garden hedge",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "Green Day at the Dump"
+      }
+    ],
+    "MAP08": [
+      {
+        "x": 3438,
+        "y": -453,
+        "yaw": 66.89,
+        "pitch": 1.99,
+        "label": "Barrel fires across the plaza",
+        "flashlight": true,
+        "scout_number": 1,
+        "map_title": "City of Fallen Angels"
+      }
+    ],
+    "MAP09": [
+      {
+        "x": 963,
+        "y": 1568,
+        "yaw": 187.0,
+        "pitch": -1.0,
+        "label": "Demon in the hedge maze",
+        "flashlight": true,
+        "scout_number": 1,
+        "map_title": "Life After People"
+      }
+    ],
+    "MAP10": [
+      {
+        "x": 1856,
+        "y": 433,
+        "yaw": 97.0,
+        "pitch": 1.99,
+        "label": "Revenant and monsters in the parking garage",
+        "flashlight": true,
+        "scout_number": 2,
+        "map_title": "Milne"
+      }
+    ],
+    "MAP11": [
+      {
+        "x": 16,
+        "y": 483,
+        "yaw": 337.04,
+        "pitch": 2.76,
+        "label": "Guards in the fluorescent service passage",
+        "flashlight": true,
+        "scout_number": 2,
+        "map_title": "Phosphorwire"
+      }
+    ],
+    "MAP12": [
+      {
+        "x": 96,
+        "y": 288,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Revenant on the timber floor",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "50% Pork, 50% Tapeworms"
+      }
+    ],
+    "MAP13": [
+      {
+        "x": 7885,
+        "y": -1392,
+        "yaw": 330.0,
+        "pitch": 4.0,
+        "label": "Cacodemon at the vine-covered corner",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "Depot"
+      }
+    ],
+    "MAP14": [
+      {
+        "x": -672,
+        "y": 1195,
+        "yaw": 216.96,
+        "pitch": 1.04,
+        "label": "Arch-vile in the shadowed hall",
+        "flashlight": true,
+        "scout_number": 1,
+        "map_title": "Walled Garden"
+      },
+      {
+        "x": 1935,
+        "y": -227,
+        "yaw": 277.0,
+        "pitch": 1.84,
+        "label": "Imps behind the barrel line",
+        "flashlight": true,
+        "scout_number": 2,
+        "map_title": "Walled Garden"
+      }
+    ],
+    "MAP15": [
+      {
+        "x": 8502,
+        "y": -8164,
+        "yaw": 66.89,
+        "pitch": -10.83,
+        "label": "Cyberdemon in the red and blue chamber",
+        "flashlight": true,
+        "scout_number": 1,
+        "map_title": "Flood Skinny Dipper"
+      },
+      {
+        "x": -1728,
+        "y": 32,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Guard in the green concrete passage",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "Flood Skinny Dipper"
+      }
+    ],
+    "MAP16": [
+      {
+        "x": -1272,
+        "y": 1422,
+        "yaw": 127.11,
+        "pitch": 1.99,
+        "label": "Burning barrels in the overgrown courtyard",
+        "flashlight": true,
+        "scout_number": 1,
+        "map_title": "Credits"
+      },
+      {
+        "x": 64,
+        "y": 1568,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Imp outside the credits room",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "Credits"
+      }
+    ]
+  }
+}

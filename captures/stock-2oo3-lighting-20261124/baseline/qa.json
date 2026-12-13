@@ -1,0 +1,3078 @@
+{
+  "campaign_map_counts": {
+    "DoomII": 32,
+    "DBP50": 16
+  },
+  "selected_pair_count": 68,
+  "decoded_frame_count": 136,
+  "size": [
+    1920,
+    1080
+  ],
+  "errors": [],
+  "warnings": [
+    "DBP50/MAP14/01-stock.png: over 97% of pixels have luminance below 16"
+  ],
+  "scenes": [
+    {
+      "campaign": "DoomII",
+      "map": "MAP01",
+      "map_title": "Entryway",
+      "number": 1,
+      "label": "Guards on the Entryway steps",
+      "camera": {
+        "x": -103,
+        "y": 1050,
+        "yaw": 90,
+        "pitch": 6
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "42f6aa5cd6a3b9a85a02bed627707bd4e4866f9a922b3cb0fbd5a0432d8b950f",
+          "mean_luminance": 40.701,
+          "luminance_stddev": 27.899,
+          "fraction_luminance_0_to_15": 0.21183,
+          "path": "DoomII/MAP01/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "672532de5a014c08c3d2f3269e16456355acdab18dd592c9591b4e63999fed36",
+          "mean_luminance": 38.397,
+          "luminance_stddev": 27.914,
+          "fraction_luminance_0_to_15": 0.22122,
+          "path": "DoomII/MAP01/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 8.951,
+        "fraction_pixels_changed": 0.97877,
+        "fraction_pixels_max_channel_delta_over_8": 0.48548,
+        "max_channel_delta": 161
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP01",
+      "map_title": "Entryway",
+      "number": 2,
+      "label": "Fluorescent corridor",
+      "camera": {
+        "x": 381,
+        "y": 1110,
+        "yaw": 90,
+        "pitch": -14
+      },
+      "lift": 0,
+      "flashlight": false,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "7d27070b3d38849f7d3778badd534a66322a205a9e3c28484243e6a8c9f06e73",
+          "mean_luminance": 72.051,
+          "luminance_stddev": 39.174,
+          "fraction_luminance_0_to_15": 0.01005,
+          "path": "DoomII/MAP01/02-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "ee97e5b98094e75dc554dd51b8a8288eba46176f8c8b5b25ccf16b02e031acd1",
+          "mean_luminance": 59.064,
+          "luminance_stddev": 30.33,
+          "fraction_luminance_0_to_15": 0.01615,
+          "path": "DoomII/MAP01/02-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 12.293,
+        "fraction_pixels_changed": 0.99655,
+        "fraction_pixels_max_channel_delta_over_8": 0.67476,
+        "max_channel_delta": 70
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP02",
+      "map_title": "Underhalls",
+      "number": 1,
+      "label": "Guard in the stone corridor",
+      "camera": {
+        "x": 1152,
+        "y": 1488,
+        "yaw": 180,
+        "pitch": 4.0
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "541bc66bb99d948213d097fb6e5754b9a79a534d38c8f3bdddd3cd83799d3d7a",
+          "mean_luminance": 53.077,
+          "luminance_stddev": 28.457,
+          "fraction_luminance_0_to_15": 0.1224,
+          "path": "DoomII/MAP02/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "54f729cbd869c4d2bd5f5ce0057b0364f20b9d73af4ad6fb0927dd39d58ea5dc",
+          "mean_luminance": 48.351,
+          "luminance_stddev": 25.4,
+          "fraction_luminance_0_to_15": 0.10531,
+          "path": "DoomII/MAP02/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 11.877,
+        "fraction_pixels_changed": 0.96756,
+        "fraction_pixels_max_channel_delta_over_8": 0.531,
+        "max_channel_delta": 195
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP03",
+      "map_title": "The Gantlet",
+      "number": 1,
+      "label": "Blue and green torches over the causeway",
+      "camera": {
+        "x": 3222,
+        "y": 3440,
+        "yaw": 7.0,
+        "pitch": -5.24
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "424ac7da2438b23223863fdd97344b474c04cdfae8a8440986d03c031db61556",
+          "mean_luminance": 25.414,
+          "luminance_stddev": 21.226,
+          "fraction_luminance_0_to_15": 0.46311,
+          "path": "DoomII/MAP03/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "e83dbee2a475cc1a6f3da4d848e29c09141d422f75268a5cb625ad13a9ad660f",
+          "mean_luminance": 25.386,
+          "luminance_stddev": 22.122,
+          "fraction_luminance_0_to_15": 0.4922,
+          "path": "DoomII/MAP03/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 1.326,
+        "fraction_pixels_changed": 0.54038,
+        "fraction_pixels_max_channel_delta_over_8": 0.05126,
+        "max_channel_delta": 83
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP04",
+      "map_title": "The Focus",
+      "number": 1,
+      "label": "Imp and armor bonuses by the grate",
+      "camera": {
+        "x": -979,
+        "y": 352,
+        "yaw": 7.0,
+        "pitch": 3.48
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "928eade098ebb235588c33c3e9b18ecbe06fc035dad2f21ea17588f0fc20cb60",
+          "mean_luminance": 17.687,
+          "luminance_stddev": 12.281,
+          "fraction_luminance_0_to_15": 0.47775,
+          "path": "DoomII/MAP04/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "c03dcec18b3d741eb0f3b423fbee506c823ee28015fb6fbbd9855ff0193f7f57",
+          "mean_luminance": 21.875,
+          "luminance_stddev": 14.463,
+          "fraction_luminance_0_to_15": 0.32627,
+          "path": "DoomII/MAP04/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 4.964,
+        "fraction_pixels_changed": 0.88777,
+        "fraction_pixels_max_channel_delta_over_8": 0.14262,
+        "max_channel_delta": 241
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP05",
+      "map_title": "The Waste Tunnels",
+      "number": 1,
+      "label": "Imp in the riveted passage",
+      "camera": {
+        "x": 384,
+        "y": -144,
+        "yaw": 180,
+        "pitch": 4.0
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "790a3b9db7a0b0f3417e5b7668f9a640154158464ec5db44e217db78ba39b381",
+          "mean_luminance": 25.079,
+          "luminance_stddev": 22.029,
+          "fraction_luminance_0_to_15": 0.31736,
+          "path": "DoomII/MAP05/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "3fd551c47558d860a4ff31f3f9f4dcb9daaeb987b8f1dd3f7a3fde7f9080bb6d",
+          "mean_luminance": 23.646,
+          "luminance_stddev": 17.879,
+          "fraction_luminance_0_to_15": 0.32693,
+          "path": "DoomII/MAP05/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 5.606,
+        "fraction_pixels_changed": 0.94812,
+        "fraction_pixels_max_channel_delta_over_8": 0.19496,
+        "max_channel_delta": 84
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP05",
+      "map_title": "The Waste Tunnels",
+      "number": 2,
+      "label": "Red torch against stone",
+      "camera": {
+        "x": 242,
+        "y": 142,
+        "yaw": 99,
+        "pitch": -14
+      },
+      "lift": 0,
+      "flashlight": false,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "36d895ac2cb2acacecb4bfe68fdff425f0aa512dc9ad6a8025e8c253ab6fd2bc",
+          "mean_luminance": 14.438,
+          "luminance_stddev": 10.248,
+          "fraction_luminance_0_to_15": 0.65376,
+          "path": "DoomII/MAP05/02-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "d3aa37fdaa38dd95b73f68fa08fa43e3e687b6f2619c422c32c500b23962e2ae",
+          "mean_luminance": 13.895,
+          "luminance_stddev": 12.345,
+          "fraction_luminance_0_to_15": 0.81006,
+          "path": "DoomII/MAP05/02-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 2.468,
+        "fraction_pixels_changed": 0.92204,
+        "fraction_pixels_max_channel_delta_over_8": 0.0647,
+        "max_channel_delta": 234
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP06",
+      "map_title": "The Crusher",
+      "number": 1,
+      "label": "Blue tech lamp at the junction",
+      "camera": {
+        "x": 1184,
+        "y": 854,
+        "yaw": 277.0,
+        "pitch": -6.19
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "d243043b47ca378b76cd70fa54e980aa8b52f93a65191a5e87c07ff2b5b704ed",
+          "mean_luminance": 6.43,
+          "luminance_stddev": 12.472,
+          "fraction_luminance_0_to_15": 0.90034,
+          "path": "DoomII/MAP06/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "8434d6c4fbf72bb1895fa5b101e68df2ebc91630d3e470546cee31a87ba4baed",
+          "mean_luminance": 11.554,
+          "luminance_stddev": 15.976,
+          "fraction_luminance_0_to_15": 0.79181,
+          "path": "DoomII/MAP06/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 5.271,
+        "fraction_pixels_changed": 0.88428,
+        "fraction_pixels_max_channel_delta_over_8": 0.18565,
+        "max_channel_delta": 234
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP07",
+      "map_title": "Dead Simple",
+      "number": 1,
+      "label": "Arachnotron in the arena approach",
+      "camera": {
+        "x": 243,
+        "y": -195,
+        "yaw": 306.97,
+        "pitch": -0.79
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "ff0e7297da99c18e5e14de70f4f6200eafb669daf19417b9d2f65e7faf1e0644",
+          "mean_luminance": 42.21,
+          "luminance_stddev": 20.821,
+          "fraction_luminance_0_to_15": 0.02291,
+          "path": "DoomII/MAP07/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "067f672932b72003d334c3d30f9ef2214d3a4a7f9aeb1f53887a4a8ae129d578",
+          "mean_luminance": 39.426,
+          "luminance_stddev": 21.165,
+          "fraction_luminance_0_to_15": 0.03618,
+          "path": "DoomII/MAP07/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 4.019,
+        "fraction_pixels_changed": 0.71582,
+        "fraction_pixels_max_channel_delta_over_8": 0.2307,
+        "max_channel_delta": 199
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP08",
+      "map_title": "Tricks and Traps",
+      "number": 1,
+      "label": "Cyberdemon in the bloodstained hall",
+      "camera": {
+        "x": 1229,
+        "y": 2016,
+        "yaw": 7.0,
+        "pitch": -10.83
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "427627d5ccd0b554e42abe96b050e969ee444d69d09d7e240107dc68d17bcbae",
+          "mean_luminance": 45.918,
+          "luminance_stddev": 21.39,
+          "fraction_luminance_0_to_15": 0.0564,
+          "path": "DoomII/MAP08/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "662faa75185d12fe187c30e232f33bdb583967083a6641abcb0b753e5cd4f610",
+          "mean_luminance": 43.389,
+          "luminance_stddev": 21.826,
+          "fraction_luminance_0_to_15": 0.04095,
+          "path": "DoomII/MAP08/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 10.217,
+        "fraction_pixels_changed": 0.98816,
+        "fraction_pixels_max_channel_delta_over_8": 0.65614,
+        "max_channel_delta": 237
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP09",
+      "map_title": "The Pit",
+      "number": 1,
+      "label": "Blue torch between concrete pillars",
+      "camera": {
+        "x": 454,
+        "y": 960,
+        "yaw": 187.0,
+        "pitch": -6.87
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "39fed102320aa2af9b302431d26460a7e949955af8a593a89a8a8e80774970e6",
+          "mean_luminance": 32.789,
+          "luminance_stddev": 12.206,
+          "fraction_luminance_0_to_15": 0.0765,
+          "path": "DoomII/MAP09/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "d923de1c29350c9de77e8b0e5be769eff1f809228dca64e0f811bf31cabadea9",
+          "mean_luminance": 34.491,
+          "luminance_stddev": 15.158,
+          "fraction_luminance_0_to_15": 0.09491,
+          "path": "DoomII/MAP09/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 3.862,
+        "fraction_pixels_changed": 0.8633,
+        "fraction_pixels_max_channel_delta_over_8": 0.14883,
+        "max_channel_delta": 220
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP10",
+      "map_title": "Refueling Base",
+      "number": 1,
+      "label": "Cyberdemon in the dark yard",
+      "camera": {
+        "x": -1261,
+        "y": -1696,
+        "yaw": 187.0,
+        "pitch": -10.83
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "64ab18a2300a98fc1ef64ced450aa322bce6c7cb923965e6ebdb6d3291c787b2",
+          "mean_luminance": 17.673,
+          "luminance_stddev": 16.933,
+          "fraction_luminance_0_to_15": 0.49085,
+          "path": "DoomII/MAP10/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "db6f8937c395426a95e00d677650365478845c5000e0bc41729dfaf26d85bf99",
+          "mean_luminance": 16.779,
+          "luminance_stddev": 20.153,
+          "fraction_luminance_0_to_15": 0.54025,
+          "path": "DoomII/MAP10/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 3.908,
+        "fraction_pixels_changed": 0.81992,
+        "fraction_pixels_max_channel_delta_over_8": 0.1797,
+        "max_channel_delta": 215
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP10",
+      "map_title": "Refueling Base",
+      "number": 2,
+      "label": "Imp caught on the stone floor",
+      "camera": {
+        "x": -608,
+        "y": -800,
+        "yaw": 180,
+        "pitch": 4.0
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "f7e1e71a165e9869385fb1a91d09b416903c6872daeef5170e2425588568cd1d",
+          "mean_luminance": 15.943,
+          "luminance_stddev": 26.515,
+          "fraction_luminance_0_to_15": 0.78199,
+          "path": "DoomII/MAP10/02-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "ea249d06cd9b99fe79427bfcbb3b65ed10ed3feba647d74c9b3a6c13b81ee09d",
+          "mean_luminance": 14.066,
+          "luminance_stddev": 23.293,
+          "fraction_luminance_0_to_15": 0.76361,
+          "path": "DoomII/MAP10/02-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 4.46,
+        "fraction_pixels_changed": 0.69659,
+        "fraction_pixels_max_channel_delta_over_8": 0.22075,
+        "max_channel_delta": 67
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP11",
+      "map_title": "'O' of Destruction!",
+      "number": 1,
+      "label": "Green torch reflections at the pillars",
+      "camera": {
+        "x": 1552,
+        "y": 1370,
+        "yaw": 277.0,
+        "pitch": -5.24
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "4fb5f83f0ac9ccbdddef1dba96fd158d2154b16f962ef86ba9aea9449ae2d446",
+          "mean_luminance": 14.18,
+          "luminance_stddev": 12.025,
+          "fraction_luminance_0_to_15": 0.63603,
+          "path": "DoomII/MAP11/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "f91efdc16de49966c4119e46510a11a38525d194e0ef32afd90f0c8712479a67",
+          "mean_luminance": 17.109,
+          "luminance_stddev": 15.237,
+          "fraction_luminance_0_to_15": 0.55198,
+          "path": "DoomII/MAP11/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 3.763,
+        "fraction_pixels_changed": 0.93826,
+        "fraction_pixels_max_channel_delta_over_8": 0.14371,
+        "max_channel_delta": 248
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP12",
+      "map_title": "The Factory",
+      "number": 1,
+      "label": "Green torches along the factory wall",
+      "camera": {
+        "x": 653,
+        "y": 2019,
+        "yaw": 157.03,
+        "pitch": -5.24
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "e1d3338b3b10160a3987f7d3206a94eb53309d16509fb24e63a85036363c532e",
+          "mean_luminance": 57.699,
+          "luminance_stddev": 65.329,
+          "fraction_luminance_0_to_15": 0.20373,
+          "path": "DoomII/MAP12/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "d6b6013ded3cf815fa44019ca8df0f912d8ac4448f6cdddda46f09a0a896ca02",
+          "mean_luminance": 58.075,
+          "luminance_stddev": 65.441,
+          "fraction_luminance_0_to_15": 0.23823,
+          "path": "DoomII/MAP12/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 2.799,
+        "fraction_pixels_changed": 0.66232,
+        "fraction_pixels_max_channel_delta_over_8": 0.12835,
+        "max_channel_delta": 101
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP12",
+      "map_title": "The Factory",
+      "number": 2,
+      "label": "Imp in the red machinery bay",
+      "camera": {
+        "x": 1280,
+        "y": 1344,
+        "yaw": 90,
+        "pitch": 4.0
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "72b18fceaf70e005dea28de619415ad8bdea07cd10a8e1d32935502f5df14818",
+          "mean_luminance": 51.935,
+          "luminance_stddev": 28.863,
+          "fraction_luminance_0_to_15": 0.03754,
+          "path": "DoomII/MAP12/02-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "542bcccb5eb3246ffd3e9996df9518c31a0d9043cfcc92cc2ee36f643eb7f890",
+          "mean_luminance": 47.584,
+          "luminance_stddev": 26.84,
+          "fraction_luminance_0_to_15": 0.06477,
+          "path": "DoomII/MAP12/02-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 8.788,
+        "fraction_pixels_changed": 0.99593,
+        "fraction_pixels_max_channel_delta_over_8": 0.7537,
+        "max_channel_delta": 86
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP13",
+      "map_title": "Downtown",
+      "number": 1,
+      "label": "Cacodemon over the blue pool",
+      "camera": {
+        "x": 1536,
+        "y": -1088,
+        "yaw": 270,
+        "pitch": 4.0
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "26a8126747387f94bbf25e2a90f20db831cd64015b00cd0730ac4aea4a8c5ef5",
+          "mean_luminance": 45.73,
+          "luminance_stddev": 37.856,
+          "fraction_luminance_0_to_15": 0.36486,
+          "path": "DoomII/MAP13/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "2a58e5bebbd68dadd00e9d0556a0baa3433e80694acbf72170b88f15d4bc5504",
+          "mean_luminance": 36.809,
+          "luminance_stddev": 32.122,
+          "fraction_luminance_0_to_15": 0.37847,
+          "path": "DoomII/MAP13/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 13.62,
+        "fraction_pixels_changed": 0.99778,
+        "fraction_pixels_max_channel_delta_over_8": 0.85703,
+        "max_channel_delta": 138
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP13",
+      "map_title": "Downtown",
+      "number": 2,
+      "label": "Cacodemons in the dark tower",
+      "camera": {
+        "x": -547,
+        "y": -1267,
+        "yaw": 216.97,
+        "pitch": -16.84
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "a72e142289fc101b3c5d588831ef2e7dbf30b03bf7573ebfdd4d3ad680474788",
+          "mean_luminance": 31.849,
+          "luminance_stddev": 47.769,
+          "fraction_luminance_0_to_15": 0.55103,
+          "path": "DoomII/MAP13/02-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "54bbb48a33a8519def12d8d5e5c1031765ff157a78f4e9b95560d672a11e8be8",
+          "mean_luminance": 31.128,
+          "luminance_stddev": 47.639,
+          "fraction_luminance_0_to_15": 0.58838,
+          "path": "DoomII/MAP13/02-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 1.578,
+        "fraction_pixels_changed": 0.41629,
+        "fraction_pixels_max_channel_delta_over_8": 0.05815,
+        "max_channel_delta": 71
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP14",
+      "map_title": "The Inmost Dens",
+      "number": 1,
+      "label": "Guard crossing the torchlit courtyard",
+      "camera": {
+        "x": 227,
+        "y": 45,
+        "yaw": 306.97,
+        "pitch": -5.24
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "36dd0fc2d593a600e449665c3a4d4d61142f27fcecea42b458e633b2beed116d",
+          "mean_luminance": 37.859,
+          "luminance_stddev": 55.499,
+          "fraction_luminance_0_to_15": 0.52052,
+          "path": "DoomII/MAP14/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "4728fb43b5a2417045d05b615653837a4ce566960975ebdd5d256dfc94108870",
+          "mean_luminance": 38.308,
+          "luminance_stddev": 55.786,
+          "fraction_luminance_0_to_15": 0.54169,
+          "path": "DoomII/MAP14/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 2.461,
+        "fraction_pixels_changed": 0.6589,
+        "fraction_pixels_max_channel_delta_over_8": 0.0803,
+        "max_channel_delta": 203
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP14",
+      "map_title": "The Inmost Dens",
+      "number": 2,
+      "label": "Red torch on the high stone ledge",
+      "camera": {
+        "x": 285,
+        "y": 252,
+        "yaw": 162,
+        "pitch": -38
+      },
+      "lift": 0,
+      "flashlight": false,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "e3c609f19250bb38dd98eb77df8829be5e2cf525be5f819874f196b43b938331",
+          "mean_luminance": 13.742,
+          "luminance_stddev": 19.0,
+          "fraction_luminance_0_to_15": 0.67915,
+          "path": "DoomII/MAP14/02-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "e02d16c9f84df1d72c6ac1ca9c447167957f4a013b18f6f34235d6f7fcd0459e",
+          "mean_luminance": 14.749,
+          "luminance_stddev": 18.383,
+          "fraction_luminance_0_to_15": 0.6692,
+          "path": "DoomII/MAP14/02-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 3.416,
+        "fraction_pixels_changed": 0.91055,
+        "fraction_pixels_max_channel_delta_over_8": 0.16981,
+        "max_channel_delta": 230
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP15",
+      "map_title": "Industrial Zone",
+      "number": 1,
+      "label": "Blue torch and imps along the timber walkway",
+      "camera": {
+        "x": 1597,
+        "y": -3187,
+        "yaw": 247.03,
+        "pitch": -5.24
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "a947342df6117c8155c9ac9288bb7a2b2a01732ff90ab38c59ab52ecd7de614e",
+          "mean_luminance": 20.624,
+          "luminance_stddev": 10.179,
+          "fraction_luminance_0_to_15": 0.29763,
+          "path": "DoomII/MAP15/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "418809dbdd0f54a9fcff32a65529d6a34b9897e62eb66cba650305fd5545d39b",
+          "mean_luminance": 20.6,
+          "luminance_stddev": 11.6,
+          "fraction_luminance_0_to_15": 0.31194,
+          "path": "DoomII/MAP15/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 3.277,
+        "fraction_pixels_changed": 0.92361,
+        "fraction_pixels_max_channel_delta_over_8": 0.09043,
+        "max_channel_delta": 171
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP16",
+      "map_title": "Suburbs",
+      "number": 1,
+      "label": "Green torch on the raised ledge",
+      "camera": {
+        "x": 271,
+        "y": 335,
+        "yaw": 45,
+        "pitch": 2
+      },
+      "lift": 0,
+      "flashlight": false,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "4d32da049d0ecfc7df3fc6cd723e3b9f6273b7f22b25d81fa42a2f64a0c323a0",
+          "mean_luminance": 44.626,
+          "luminance_stddev": 18.172,
+          "fraction_luminance_0_to_15": 0.03046,
+          "path": "DoomII/MAP16/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "7bbf7e17de82e9fe58b3c910e36afaee2a3975ed4978348c0fb2266b4ba00d9f",
+          "mean_luminance": 42.242,
+          "luminance_stddev": 19.917,
+          "fraction_luminance_0_to_15": 0.03108,
+          "path": "DoomII/MAP16/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 6.87,
+        "fraction_pixels_changed": 0.98623,
+        "fraction_pixels_max_channel_delta_over_8": 0.61981,
+        "max_channel_delta": 70
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP17",
+      "map_title": "Tenements",
+      "number": 1,
+      "label": "Imps in the lit metal bay",
+      "camera": {
+        "x": -1216,
+        "y": -3360,
+        "yaw": 180,
+        "pitch": 4.0
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "3f90d82b8cadac16b547343b3911243169a25e416db8cd7e3add30d8ab278220",
+          "mean_luminance": 28.296,
+          "luminance_stddev": 41.748,
+          "fraction_luminance_0_to_15": 0.42519,
+          "path": "DoomII/MAP17/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "aca87f6731a4c58b0f4030210120ef879f7c5f03a8491743fa092890b2eec6e7",
+          "mean_luminance": 25.708,
+          "luminance_stddev": 29.434,
+          "fraction_luminance_0_to_15": 0.425,
+          "path": "DoomII/MAP17/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 9.03,
+        "fraction_pixels_changed": 0.96717,
+        "fraction_pixels_max_channel_delta_over_8": 0.28235,
+        "max_channel_delta": 232
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP18",
+      "map_title": "The Courtyard",
+      "number": 1,
+      "label": "Imps massed on the causeway",
+      "camera": {
+        "x": -1565,
+        "y": -1107,
+        "yaw": 337.03,
+        "pitch": 1.84
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "f7c98194b14f6e4e1d57075ea7d0562d4ae9e9939ba6a7ffc3f720acccfa03f3",
+          "mean_luminance": 42.799,
+          "luminance_stddev": 58.08,
+          "fraction_luminance_0_to_15": 0.38764,
+          "path": "DoomII/MAP18/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "45a1b55f5f01bbd55408d04707f28d0bb0e6f021902b83b69249740d8c06560e",
+          "mean_luminance": 47.189,
+          "luminance_stddev": 56.858,
+          "fraction_luminance_0_to_15": 0.25568,
+          "path": "DoomII/MAP18/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 5.956,
+        "fraction_pixels_changed": 0.64307,
+        "fraction_pixels_max_channel_delta_over_8": 0.33844,
+        "max_channel_delta": 107
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP18",
+      "map_title": "The Courtyard",
+      "number": 2,
+      "label": "Demons in the enclosed hall",
+      "camera": {
+        "x": 1488,
+        "y": -304,
+        "yaw": 180,
+        "pitch": 4.0
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "08f5c7ee1a3afc72a97b3d473d1a1bba99503e9b6ec8e1a24c705b3a7cdeff15",
+          "mean_luminance": 20.962,
+          "luminance_stddev": 12.927,
+          "fraction_luminance_0_to_15": 0.36221,
+          "path": "DoomII/MAP18/02-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "d230519d55c4bcb3a97657e0784145045e81b432a157eb5db10c9a0efe9476ae",
+          "mean_luminance": 22.749,
+          "luminance_stddev": 20.353,
+          "fraction_luminance_0_to_15": 0.36641,
+          "path": "DoomII/MAP18/02-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 5.74,
+        "fraction_pixels_changed": 0.9138,
+        "fraction_pixels_max_channel_delta_over_8": 0.18037,
+        "max_channel_delta": 220
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP19",
+      "map_title": "The Citadel",
+      "number": 1,
+      "label": "Blue torch reflections across the pool",
+      "camera": {
+        "x": -707,
+        "y": 1875,
+        "yaw": 157.03,
+        "pitch": -0.26
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "b02e7d062b5b9589074b0ff62e6ada12538c69987eba93c290abe75d3872c683",
+          "mean_luminance": 49.414,
+          "luminance_stddev": 58.45,
+          "fraction_luminance_0_to_15": 0.4283,
+          "path": "DoomII/MAP19/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "c001446bcccfff908ab8dda292143577b78895cccf1a40290107188f21cc3acf",
+          "mean_luminance": 51.976,
+          "luminance_stddev": 59.327,
+          "fraction_luminance_0_to_15": 0.41067,
+          "path": "DoomII/MAP19/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 6.142,
+        "fraction_pixels_changed": 0.75804,
+        "fraction_pixels_max_channel_delta_over_8": 0.36844,
+        "max_channel_delta": 255
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP20",
+      "map_title": "Gotcha!",
+      "number": 1,
+      "label": "Guard beside the torchlit gate",
+      "camera": {
+        "x": 2170,
+        "y": -3776,
+        "yaw": 7.0,
+        "pitch": -6.87
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "b2a7be15a8d78fa90f4054c776fb9f62b26e4542746307da2ef45ad95ae503a0",
+          "mean_luminance": 59.255,
+          "luminance_stddev": 52.959,
+          "fraction_luminance_0_to_15": 0.08723,
+          "path": "DoomII/MAP20/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "e7c0b1690f9387df606f604db7115aa5819a55bf7a815e0f8ce3e2978228dea6",
+          "mean_luminance": 59.646,
+          "luminance_stddev": 54.517,
+          "fraction_luminance_0_to_15": 0.08877,
+          "path": "DoomII/MAP20/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 5.625,
+        "fraction_pixels_changed": 0.74093,
+        "fraction_pixels_max_channel_delta_over_8": 0.37194,
+        "max_channel_delta": 201
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP21",
+      "map_title": "Nirvana",
+      "number": 1,
+      "label": "Imps beside the glowing barrel",
+      "camera": {
+        "x": 3126,
+        "y": 3884,
+        "yaw": 66.89,
+        "pitch": 3.48
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "f72bb94bfd1c3654d3ff48cf4a1695a62dc5ac317e0960918db235b76476435c",
+          "mean_luminance": 33.705,
+          "luminance_stddev": 26.255,
+          "fraction_luminance_0_to_15": 0.22126,
+          "path": "DoomII/MAP21/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "c4df94e650b7bf0401595a10613c60520a55c7f58725e27cb72090fbe2cf69ea",
+          "mean_luminance": 28.602,
+          "luminance_stddev": 25.262,
+          "fraction_luminance_0_to_15": 0.32841,
+          "path": "DoomII/MAP21/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 7.353,
+        "fraction_pixels_changed": 0.99616,
+        "fraction_pixels_max_channel_delta_over_8": 0.47405,
+        "max_channel_delta": 111
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP22",
+      "map_title": "The Catacombs",
+      "number": 1,
+      "label": "Red and green torch niches",
+      "camera": {
+        "x": -499,
+        "y": -19,
+        "yaw": 247.03,
+        "pitch": -11.41
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "c8b8943a5e839d23b5ee9d72a4c02eba2f1c0d819e358e0a02e5375833fac97c",
+          "mean_luminance": 11.166,
+          "luminance_stddev": 14.203,
+          "fraction_luminance_0_to_15": 0.80952,
+          "path": "DoomII/MAP22/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "76050f56f8d09311343620c6f3e83a31056c0dd866387666d31e6067dff1e97e",
+          "mean_luminance": 18.673,
+          "luminance_stddev": 19.448,
+          "fraction_luminance_0_to_15": 0.53062,
+          "path": "DoomII/MAP22/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 7.301,
+        "fraction_pixels_changed": 0.92097,
+        "fraction_pixels_max_channel_delta_over_8": 0.39751,
+        "max_channel_delta": 232
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP23",
+      "map_title": "Barrels O' Fun",
+      "number": 1,
+      "label": "Burning barrels and a Cacodemon",
+      "camera": {
+        "x": -489,
+        "y": 1915,
+        "yaw": 119,
+        "pitch": 2
+      },
+      "lift": 0,
+      "flashlight": false,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "77d7c846c4e07705c05849e83c814b4e8510b4101f5cb6a0e247a1077fd86a77",
+          "mean_luminance": 44.884,
+          "luminance_stddev": 16.612,
+          "fraction_luminance_0_to_15": 0.01335,
+          "path": "DoomII/MAP23/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "cee225b9f6da53526e7bd8e37add7060c76bc2e93e8b54bc4115d1c0b33ce089",
+          "mean_luminance": 51.407,
+          "luminance_stddev": 23.44,
+          "fraction_luminance_0_to_15": 0.0131,
+          "path": "DoomII/MAP23/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 8.409,
+        "fraction_pixels_changed": 0.99773,
+        "fraction_pixels_max_channel_delta_over_8": 0.52145,
+        "max_channel_delta": 153
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP24",
+      "map_title": "The Chasm",
+      "number": 1,
+      "label": "Platforms over the blue chasm",
+      "camera": {
+        "x": -1980,
+        "y": -2790,
+        "yaw": 217.11,
+        "pitch": 4.47
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "8e6dc4cafec935ca23d51b6c8be59edbd99b7627bb137eb05bc5db41ab4fc159",
+          "mean_luminance": 23.551,
+          "luminance_stddev": 40.883,
+          "fraction_luminance_0_to_15": 0.7939,
+          "path": "DoomII/MAP24/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "ee35e47f70a8910c91561974b8f7048923fb2a9824b83f9e5e2618ed3caf987b",
+          "mean_luminance": 22.238,
+          "luminance_stddev": 40.942,
+          "fraction_luminance_0_to_15": 0.80141,
+          "path": "DoomII/MAP24/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 6.32,
+        "fraction_pixels_changed": 0.98899,
+        "fraction_pixels_max_channel_delta_over_8": 0.54268,
+        "max_channel_delta": 223
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP25",
+      "map_title": "Bloodfalls",
+      "number": 1,
+      "label": "Red torches around the cavern",
+      "camera": {
+        "x": 1875,
+        "y": 1661,
+        "yaw": 337.03,
+        "pitch": -5.24
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "79cc5329a69510fd102bf063fac4121d0b12fa54d171260bb8ebf7bac9f400b3",
+          "mean_luminance": 7.9,
+          "luminance_stddev": 8.443,
+          "fraction_luminance_0_to_15": 0.93735,
+          "path": "DoomII/MAP25/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "035ec71cfe834b3656b1770586f1a8d6c79ea8fe01dca766b357b82427803a02",
+          "mean_luminance": 19.358,
+          "luminance_stddev": 12.686,
+          "fraction_luminance_0_to_15": 0.36995,
+          "path": "DoomII/MAP25/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 10.31,
+        "fraction_pixels_changed": 0.99885,
+        "fraction_pixels_max_channel_delta_over_8": 0.74813,
+        "max_channel_delta": 148
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP25",
+      "map_title": "Bloodfalls",
+      "number": 2,
+      "label": "Pain Elemental above the pool",
+      "camera": {
+        "x": 1056,
+        "y": -2464,
+        "yaw": 180,
+        "pitch": 4.0
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "1db9ba48758e3673ed524bfcea59b247cba9133d87151f00b158af654649ead5",
+          "mean_luminance": 12.581,
+          "luminance_stddev": 8.01,
+          "fraction_luminance_0_to_15": 0.68936,
+          "path": "DoomII/MAP25/02-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "412a54aea45538c049db0938a68d2d3aae846ec1ee977fe6729f734bc88cdf22",
+          "mean_luminance": 18.314,
+          "luminance_stddev": 15.93,
+          "fraction_luminance_0_to_15": 0.47378,
+          "path": "DoomII/MAP25/02-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 6.322,
+        "fraction_pixels_changed": 0.9436,
+        "fraction_pixels_max_channel_delta_over_8": 0.16347,
+        "max_channel_delta": 169
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP26",
+      "map_title": "The Abandoned Mines",
+      "number": 1,
+      "label": "Mancubus on the mine ledge",
+      "camera": {
+        "x": -288,
+        "y": 86,
+        "yaw": 277.0,
+        "pitch": -2.07
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "a887732e22ad9a8b9da1cdada02c71a4796210cbe28cb4effe5812fac6425072",
+          "mean_luminance": 34.801,
+          "luminance_stddev": 17.386,
+          "fraction_luminance_0_to_15": 0.12279,
+          "path": "DoomII/MAP26/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "cfb8204ca605ad97ea6e817e47038e381a27c66d6f792e9552e6d1eedbeda718",
+          "mean_luminance": 31.657,
+          "luminance_stddev": 20.476,
+          "fraction_luminance_0_to_15": 0.15147,
+          "path": "DoomII/MAP26/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 6.661,
+        "fraction_pixels_changed": 0.90011,
+        "fraction_pixels_max_channel_delta_over_8": 0.38079,
+        "max_channel_delta": 190
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP27",
+      "map_title": "Monster Condo",
+      "number": 1,
+      "label": "Imp in the torchlit library",
+      "camera": {
+        "x": 470,
+        "y": -2064,
+        "yaw": 7.0,
+        "pitch": -5.24
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "08ac126fccfecdc73eae511b1fc396bbdcdfe4977494075aea834df91482c10f",
+          "mean_luminance": 12.69,
+          "luminance_stddev": 13.562,
+          "fraction_luminance_0_to_15": 0.70705,
+          "path": "DoomII/MAP27/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "02fbcb34c537ea21b6228794d8f55520ddc73d79db206af08647d50d7baf657e",
+          "mean_luminance": 15.6,
+          "luminance_stddev": 15.861,
+          "fraction_luminance_0_to_15": 0.64379,
+          "path": "DoomII/MAP27/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 3.888,
+        "fraction_pixels_changed": 0.93228,
+        "fraction_pixels_max_channel_delta_over_8": 0.15943,
+        "max_channel_delta": 102
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP28",
+      "map_title": "The Spirit World",
+      "number": 1,
+      "label": "Torches along the rough stone arches",
+      "camera": {
+        "x": 175,
+        "y": -81,
+        "yaw": 45,
+        "pitch": -6
+      },
+      "lift": 0,
+      "flashlight": false,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "56410af80f491487074a284d09034516c6639d496783827332c185eeb5a8f3d4",
+          "mean_luminance": 17.211,
+          "luminance_stddev": 16.529,
+          "fraction_luminance_0_to_15": 0.50985,
+          "path": "DoomII/MAP28/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "60d175247936719f755c4dbd0cfb4d27de4600a4fb0d5491cf732a43657a1e55",
+          "mean_luminance": 22.477,
+          "luminance_stddev": 22.121,
+          "fraction_luminance_0_to_15": 0.41189,
+          "path": "DoomII/MAP28/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 5.267,
+        "fraction_pixels_changed": 0.98009,
+        "fraction_pixels_max_channel_delta_over_8": 0.52571,
+        "max_channel_delta": 79
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP29",
+      "map_title": "The Living End",
+      "number": 1,
+      "label": "Imp at the torchlit bridge",
+      "camera": {
+        "x": 323,
+        "y": 563,
+        "yaw": 67.03,
+        "pitch": -9.38
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "e417a57a107c4796d2a7283bd17c59842a88bbf0225b460c8059731a239d5002",
+          "mean_luminance": 20.981,
+          "luminance_stddev": 19.401,
+          "fraction_luminance_0_to_15": 0.53804,
+          "path": "DoomII/MAP29/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "6c32d5649fdfb7a8c66f432d7676f1718b09aef16fbef5b5006f5bea787ca0ea",
+          "mean_luminance": 23.592,
+          "luminance_stddev": 22.833,
+          "fraction_luminance_0_to_15": 0.50463,
+          "path": "DoomII/MAP29/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 4.161,
+        "fraction_pixels_changed": 0.89309,
+        "fraction_pixels_max_channel_delta_over_8": 0.21415,
+        "max_channel_delta": 136
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP29",
+      "map_title": "The Living End",
+      "number": 2,
+      "label": "Torch and ribbed steel door",
+      "camera": {
+        "x": 1155,
+        "y": 363,
+        "yaw": 239,
+        "pitch": 2
+      },
+      "lift": 0,
+      "flashlight": false,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "f46271b944fdbaecf72c35e5e56d157c7e47976d0f55861a90c609ce001979a6",
+          "mean_luminance": 39.122,
+          "luminance_stddev": 32.506,
+          "fraction_luminance_0_to_15": 0.14149,
+          "path": "DoomII/MAP29/02-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "37a4c960ec19d332418587d4ba046c8aa8adf1ea64a5b9beacbc6c67842416dc",
+          "mean_luminance": 39.246,
+          "luminance_stddev": 26.645,
+          "fraction_luminance_0_to_15": 0.1031,
+          "path": "DoomII/MAP29/02-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 6.355,
+        "fraction_pixels_changed": 0.9927,
+        "fraction_pixels_max_channel_delta_over_8": 0.57359,
+        "max_channel_delta": 232
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP30",
+      "map_title": "Icon of Sin",
+      "number": 1,
+      "label": "Icon of Sin across the arena",
+      "camera": {
+        "x": 2880,
+        "y": 720,
+        "yaw": 90,
+        "pitch": -31
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "7d87ebd5fa8fe9cbba38f72dde645649b62375aa7c6180096b38542b8fc19ade",
+          "mean_luminance": 22.948,
+          "luminance_stddev": 17.842,
+          "fraction_luminance_0_to_15": 0.38367,
+          "path": "DoomII/MAP30/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "7a6872ad0b169a98f05ab18703868a6a8d1f74edd144033d297b97b12f9ae3bc",
+          "mean_luminance": 17.68,
+          "luminance_stddev": 12.848,
+          "fraction_luminance_0_to_15": 0.62851,
+          "path": "DoomII/MAP30/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 5.728,
+        "fraction_pixels_changed": 0.98793,
+        "fraction_pixels_max_channel_delta_over_8": 0.34264,
+        "max_channel_delta": 154
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP30",
+      "map_title": "Icon of Sin",
+      "number": 2,
+      "label": "Armory beneath the stone arches",
+      "camera": {
+        "x": 2848,
+        "y": -928,
+        "yaw": 90,
+        "pitch": 3
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "818a6ff05d5e06c4e60a5544992bbf4bd6b3f70e847c4b81e25ce9435a3e05ed",
+          "mean_luminance": 29.105,
+          "luminance_stddev": 20.804,
+          "fraction_luminance_0_to_15": 0.22862,
+          "path": "DoomII/MAP30/02-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "a124d7678de8fef1460104873851ccbd68a95d65d19ee72e47e56be78d340ae2",
+          "mean_luminance": 26.397,
+          "luminance_stddev": 16.5,
+          "fraction_luminance_0_to_15": 0.23253,
+          "path": "DoomII/MAP30/02-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 6.54,
+        "fraction_pixels_changed": 0.9297,
+        "fraction_pixels_max_channel_delta_over_8": 0.37058,
+        "max_channel_delta": 236
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP31",
+      "map_title": "Wolfenstein",
+      "number": 1,
+      "label": "Green torch in the Wolfenstein hall",
+      "camera": {
+        "x": -3940,
+        "y": 3450,
+        "yaw": 336.89,
+        "pitch": -9.87
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "3825b417f8ea871dc0e55b960462829f343356ffb3bb8c7bd778c9257db4a107",
+          "mean_luminance": 41.333,
+          "luminance_stddev": 21.753,
+          "fraction_luminance_0_to_15": 0.0354,
+          "path": "DoomII/MAP31/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "5f893362d29ada7975ad5b94ed6a60b80b1080db5dcd58521df132a8f3e6eb8f",
+          "mean_luminance": 39.888,
+          "luminance_stddev": 21.107,
+          "fraction_luminance_0_to_15": 0.04312,
+          "path": "DoomII/MAP31/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 5.002,
+        "fraction_pixels_changed": 0.90357,
+        "fraction_pixels_max_channel_delta_over_8": 0.24138,
+        "max_channel_delta": 216
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP31",
+      "map_title": "Wolfenstein",
+      "number": 2,
+      "label": "Red and blue fire wall",
+      "camera": {
+        "x": 1643,
+        "y": -1275,
+        "yaw": 236,
+        "pitch": -8
+      },
+      "lift": 0,
+      "flashlight": false,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "1a6a63dbd487c4ca984635ff865a433d4052d9bec2c66a65b7d2c387facd2d92",
+          "mean_luminance": 31.007,
+          "luminance_stddev": 20.911,
+          "fraction_luminance_0_to_15": 0.35236,
+          "path": "DoomII/MAP31/02-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "f8ad5e27055ddeda77e4fe8eb41b1adcd9ca0fd335bf10250172ee5f4c326bcb",
+          "mean_luminance": 23.418,
+          "luminance_stddev": 13.091,
+          "fraction_luminance_0_to_15": 0.38502,
+          "path": "DoomII/MAP31/02-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 12.423,
+        "fraction_pixels_changed": 0.9833,
+        "fraction_pixels_max_channel_delta_over_8": 0.88203,
+        "max_channel_delta": 168
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP32",
+      "map_title": "Grosse",
+      "number": 1,
+      "label": "Blue torch at the brick crossroads",
+      "camera": {
+        "x": 208,
+        "y": 3795,
+        "yaw": 216.96,
+        "pitch": -6.87
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "8ef4975cca129202d56095d8893b1cd979e1c3c893999c7ccf52f201679173ef",
+          "mean_luminance": 45.896,
+          "luminance_stddev": 38.093,
+          "fraction_luminance_0_to_15": 0.30926,
+          "path": "DoomII/MAP32/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "3ddaec4a8f62b43346d91a21d9784dbc78911ba4ecb9c43376c9caa97dc1d6dd",
+          "mean_luminance": 44.182,
+          "luminance_stddev": 38.436,
+          "fraction_luminance_0_to_15": 0.37348,
+          "path": "DoomII/MAP32/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 4.714,
+        "fraction_pixels_changed": 0.88538,
+        "fraction_pixels_max_channel_delta_over_8": 0.31177,
+        "max_channel_delta": 181
+      }
+    },
+    {
+      "campaign": "DoomII",
+      "map": "MAP32",
+      "map_title": "Grosse",
+      "number": 2,
+      "label": "Cyberdemon in the boss room",
+      "camera": {
+        "x": 544,
+        "y": 7040,
+        "yaw": 180,
+        "pitch": 4.0
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "d5bd3c0964fd418ad526d862fdec0adde778c8ec16f5df05fc69469736798dcc",
+          "mean_luminance": 30.408,
+          "luminance_stddev": 17.093,
+          "fraction_luminance_0_to_15": 0.19837,
+          "path": "DoomII/MAP32/02-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "87121702c5347a7071ef16acd47f3af89b88a6bdc785387fae17a0f0b8d40286",
+          "mean_luminance": 36.081,
+          "luminance_stddev": 22.905,
+          "fraction_luminance_0_to_15": 0.11789,
+          "path": "DoomII/MAP32/02-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 8.591,
+        "fraction_pixels_changed": 0.99118,
+        "fraction_pixels_max_channel_delta_over_8": 0.30099,
+        "max_channel_delta": 240
+      }
+    },
+    {
+      "campaign": "DBP50",
+      "map": "MAP01",
+      "map_title": "The Passage",
+      "number": 1,
+      "label": "Revenant and guards behind the fence",
+      "camera": {
+        "x": -2883,
+        "y": 3539,
+        "yaw": 157.03,
+        "pitch": 1.05
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "6ebad4590c472f0c7b86d92686feb991757650646ce542669e2226f058e9ae5f",
+          "mean_luminance": 28.898,
+          "luminance_stddev": 21.065,
+          "fraction_luminance_0_to_15": 0.30953,
+          "path": "DBP50/MAP01/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "c3e0ac080a72bd6b5af644c83f6e465bd2e2d0ac89d09bab00be64cebb0cdb76",
+          "mean_luminance": 26.808,
+          "luminance_stddev": 17.363,
+          "fraction_luminance_0_to_15": 0.25612,
+          "path": "DBP50/MAP01/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 5.534,
+        "fraction_pixels_changed": 0.97383,
+        "fraction_pixels_max_channel_delta_over_8": 0.25265,
+        "max_channel_delta": 176
+      }
+    },
+    {
+      "campaign": "DBP50",
+      "map": "MAP02",
+      "map_title": "Nothing But Flowers",
+      "number": 1,
+      "label": "Barrel fire beside the subway grate",
+      "camera": {
+        "x": -653,
+        "y": 1629,
+        "yaw": 306.97,
+        "pitch": 3.15
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "feb1f4b6264f1b1acf83f2f30e9f8adeb1a7f2e5705a431f09bed17ef6d0659e",
+          "mean_luminance": 9.8,
+          "luminance_stddev": 12.323,
+          "fraction_luminance_0_to_15": 0.85153,
+          "path": "DBP50/MAP02/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "9fbcc6411b19c3b008bbfc651200304312617f0297059bf826b8a5fa2ebb1745",
+          "mean_luminance": 15.851,
+          "luminance_stddev": 18.214,
+          "fraction_luminance_0_to_15": 0.63421,
+          "path": "DBP50/MAP02/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 5.525,
+        "fraction_pixels_changed": 0.87851,
+        "fraction_pixels_max_channel_delta_over_8": 0.23082,
+        "max_channel_delta": 203
+      }
+    },
+    {
+      "campaign": "DBP50",
+      "map": "MAP03",
+      "map_title": "Concrete Jungle",
+      "number": 1,
+      "label": "Arachnotron in the overgrown street",
+      "camera": {
+        "x": 5220,
+        "y": -6790,
+        "yaw": 217.11,
+        "pitch": 0.5
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "b2ffd41a6e17daaff40dcf59a5669ebe3650579f8f52c2ca3b52e042b025bbbd",
+          "mean_luminance": 39.089,
+          "luminance_stddev": 35.607,
+          "fraction_luminance_0_to_15": 0.22007,
+          "path": "DBP50/MAP03/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "319a30b097ec65584641441a340ccbc6ded42593ed8763d7a5c4cded91007a1a",
+          "mean_luminance": 43.46,
+          "luminance_stddev": 37.797,
+          "fraction_luminance_0_to_15": 0.17794,
+          "path": "DBP50/MAP03/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 4.46,
+        "fraction_pixels_changed": 0.80361,
+        "fraction_pixels_max_channel_delta_over_8": 0.10361,
+        "max_channel_delta": 229
+      }
+    },
+    {
+      "campaign": "DBP50",
+      "map": "MAP03",
+      "map_title": "Concrete Jungle",
+      "number": 2,
+      "label": "Baron in the ivy-lined courtyard",
+      "camera": {
+        "x": 4064,
+        "y": -6074,
+        "yaw": 97.0,
+        "pitch": -0.53
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "7c23296ca3671e8f8f31d531491cc73d9c7e0ccfc4e42972a547c1a7089185e2",
+          "mean_luminance": 49.746,
+          "luminance_stddev": 35.386,
+          "fraction_luminance_0_to_15": 0.16677,
+          "path": "DBP50/MAP03/02-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "b5e99edbd32c5e2047c7c995dd77800490d7536acc7ca9c26aab55e9c699b330",
+          "mean_luminance": 56.667,
+          "luminance_stddev": 39.283,
+          "fraction_luminance_0_to_15": 0.12386,
+          "path": "DBP50/MAP03/02-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 6.268,
+        "fraction_pixels_changed": 0.69387,
+        "fraction_pixels_max_channel_delta_over_8": 0.32875,
+        "max_channel_delta": 119
+      }
+    },
+    {
+      "campaign": "DBP50",
+      "map": "MAP04",
+      "map_title": "UrbEx",
+      "number": 1,
+      "label": "Guards around a burning barrel",
+      "camera": {
+        "x": 192,
+        "y": -318,
+        "yaw": 37.11,
+        "pitch": 1.99
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "9eb6ed2352342977195ea334dd2b350c03b1f0a9540967b87df613b679e3f909",
+          "mean_luminance": 15.527,
+          "luminance_stddev": 17.564,
+          "fraction_luminance_0_to_15": 0.63296,
+          "path": "DBP50/MAP04/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "50a1e138165bbf21f9585c84992da573d662f3c77fa5056f5d33f6f4ce28e967",
+          "mean_luminance": 29.135,
+          "luminance_stddev": 28.91,
+          "fraction_luminance_0_to_15": 0.40367,
+          "path": "DBP50/MAP04/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 12.231,
+        "fraction_pixels_changed": 0.99263,
+        "fraction_pixels_max_channel_delta_over_8": 0.58496,
+        "max_channel_delta": 217
+      }
+    },
+    {
+      "campaign": "DBP50",
+      "map": "MAP04",
+      "map_title": "UrbEx",
+      "number": 2,
+      "label": "Guard at the head of the metal stairs",
+      "camera": {
+        "x": 929,
+        "y": 62,
+        "yaw": 0,
+        "pitch": 4.0
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "3a40f31f023a7696038db5a5e527b61442008f31df09ee67c9a3e9df3db63f17",
+          "mean_luminance": 36.524,
+          "luminance_stddev": 19.443,
+          "fraction_luminance_0_to_15": 0.1386,
+          "path": "DBP50/MAP04/02-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "06010f7cef77f96a33edd7a0f912167ba198629e92f6be043db06833b5f25336",
+          "mean_luminance": 48.372,
+          "luminance_stddev": 21.668,
+          "fraction_luminance_0_to_15": 0.05377,
+          "path": "DBP50/MAP04/02-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 13.753,
+        "fraction_pixels_changed": 0.99937,
+        "fraction_pixels_max_channel_delta_over_8": 0.74375,
+        "max_channel_delta": 186
+      }
+    },
+    {
+      "campaign": "DBP50",
+      "map": "MAP05",
+      "map_title": "Lush",
+      "number": 1,
+      "label": "Hell knights emerging from the dark",
+      "camera": {
+        "x": 3837,
+        "y": -4240,
+        "yaw": 67.04,
+        "pitch": -0.35
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "6202f2832a99a2db5fd98b5e82b3135734a512ff61a01b4a6c2b12d637a278b1",
+          "mean_luminance": 12.052,
+          "luminance_stddev": 15.341,
+          "fraction_luminance_0_to_15": 0.74789,
+          "path": "DBP50/MAP05/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "8846c4461c8d0fe65c84e20335d575a4a700cd46e8c6398cb094d1c3bc2dd99f",
+          "mean_luminance": 16.91,
+          "luminance_stddev": 22.762,
+          "fraction_luminance_0_to_15": 0.68818,
+          "path": "DBP50/MAP05/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 5.445,
+        "fraction_pixels_changed": 0.8846,
+        "fraction_pixels_max_channel_delta_over_8": 0.15393,
+        "max_channel_delta": 163
+      }
+    },
+    {
+      "campaign": "DBP50",
+      "map": "MAP05",
+      "map_title": "Lush",
+      "number": 2,
+      "label": "Guard on the mossy balcony",
+      "camera": {
+        "x": 6480,
+        "y": -5888,
+        "yaw": 180,
+        "pitch": 4.0
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "789dc368b2ebebe603e357c18f0fe5e894cea35da975d2060fd5360124fcf27e",
+          "mean_luminance": 31.002,
+          "luminance_stddev": 23.357,
+          "fraction_luminance_0_to_15": 0.27372,
+          "path": "DBP50/MAP05/02-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "afe45f1a7ec6cfc858bc7d5cb571df85d41cb4b3ccf27fce07fb5d2dc670879c",
+          "mean_luminance": 37.612,
+          "luminance_stddev": 27.92,
+          "fraction_luminance_0_to_15": 0.17365,
+          "path": "DBP50/MAP05/02-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 6.0,
+        "fraction_pixels_changed": 0.91936,
+        "fraction_pixels_max_channel_delta_over_8": 0.20722,
+        "max_channel_delta": 194
+      }
+    },
+    {
+      "campaign": "DBP50",
+      "map": "MAP06",
+      "map_title": "Growing Cadenza",
+      "number": 1,
+      "label": "Burning barrel in the service yard",
+      "camera": {
+        "x": -531,
+        "y": 1024,
+        "yaw": 7.0,
+        "pitch": 1.99
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "674a7081af8aa37f920fcb6d8b9f0c0756dc5bce4003ee34adfa1eee77ed567f",
+          "mean_luminance": 26.184,
+          "luminance_stddev": 21.403,
+          "fraction_luminance_0_to_15": 0.37121,
+          "path": "DBP50/MAP06/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "8f4406a6da34f35a78cbe056bbe418eabcaf0a3915d4810f47ed48d3312a4961",
+          "mean_luminance": 32.273,
+          "luminance_stddev": 25.505,
+          "fraction_luminance_0_to_15": 0.26138,
+          "path": "DBP50/MAP06/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 5.331,
+        "fraction_pixels_changed": 0.8617,
+        "fraction_pixels_max_channel_delta_over_8": 0.29607,
+        "max_channel_delta": 72
+      }
+    },
+    {
+      "campaign": "DBP50",
+      "map": "MAP06",
+      "map_title": "Growing Cadenza",
+      "number": 2,
+      "label": "Guard in the glossy tiled room",
+      "camera": {
+        "x": -587,
+        "y": -72,
+        "yaw": 30.0,
+        "pitch": 4.0
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "5dacf121f0a44f8f931eaba61d7c88c41586bb52b1a17c269a6523c3fdbaa81b",
+          "mean_luminance": 51.437,
+          "luminance_stddev": 23.921,
+          "fraction_luminance_0_to_15": 0.04039,
+          "path": "DBP50/MAP06/02-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "3e520c199d9c35d2ea1f0f6f957fae3705a7145501c4975ab5e8b53453e56292",
+          "mean_luminance": 60.987,
+          "luminance_stddev": 30.411,
+          "fraction_luminance_0_to_15": 0.02572,
+          "path": "DBP50/MAP06/02-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 9.322,
+        "fraction_pixels_changed": 0.91228,
+        "fraction_pixels_max_channel_delta_over_8": 0.26594,
+        "max_channel_delta": 194
+      }
+    },
+    {
+      "campaign": "DBP50",
+      "map": "MAP07",
+      "map_title": "Green Day at the Dump",
+      "number": 1,
+      "label": "Guard by the specials board",
+      "camera": {
+        "x": -952,
+        "y": 566,
+        "yaw": 97.0,
+        "pitch": 1.05
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "b02029618bd877283e36fcedd42ddc18d83da052d36830b46537dbe151599b07",
+          "mean_luminance": 30.873,
+          "luminance_stddev": 19.212,
+          "fraction_luminance_0_to_15": 0.22387,
+          "path": "DBP50/MAP07/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "40d131152ad3f47dd80b7d476450a4d5df80c497bb66bf8aedde59cbf6ab1b96",
+          "mean_luminance": 37.487,
+          "luminance_stddev": 23.982,
+          "fraction_luminance_0_to_15": 0.16076,
+          "path": "DBP50/MAP07/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 6.751,
+        "fraction_pixels_changed": 0.97449,
+        "fraction_pixels_max_channel_delta_over_8": 0.24833,
+        "max_channel_delta": 185
+      }
+    },
+    {
+      "campaign": "DBP50",
+      "map": "MAP07",
+      "map_title": "Green Day at the Dump",
+      "number": 2,
+      "label": "Hell knights behind the garden hedge",
+      "camera": {
+        "x": -1048,
+        "y": 656,
+        "yaw": 180,
+        "pitch": 4.0
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "1d3702e64a750340e67b505940ea31f4ec8d03d32da8ac609b3896f10226da3b",
+          "mean_luminance": 43.562,
+          "luminance_stddev": 26.154,
+          "fraction_luminance_0_to_15": 0.12073,
+          "path": "DBP50/MAP07/02-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "6d8085efda8e2ed828975f74d8d9d7b0575751dd289a841cd522d53bbcb4cb8b",
+          "mean_luminance": 48.929,
+          "luminance_stddev": 31.483,
+          "fraction_luminance_0_to_15": 0.09779,
+          "path": "DBP50/MAP07/02-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 9.379,
+        "fraction_pixels_changed": 0.95333,
+        "fraction_pixels_max_channel_delta_over_8": 0.49967,
+        "max_channel_delta": 132
+      }
+    },
+    {
+      "campaign": "DBP50",
+      "map": "MAP08",
+      "map_title": "City of Fallen Angels",
+      "number": 1,
+      "label": "Barrel fires across the plaza",
+      "camera": {
+        "x": 3438,
+        "y": -453,
+        "yaw": 66.89,
+        "pitch": 1.99
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "06f09b23bd98f0e66927de5baef2d80bda2e80a7e52cdc59c56728dd1afeff80",
+          "mean_luminance": 31.356,
+          "luminance_stddev": 25.797,
+          "fraction_luminance_0_to_15": 0.26064,
+          "path": "DBP50/MAP08/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "55d9707fc42854cb5243c0f4458f34f0ed2701af9ba5261e0beffb0396e75c91",
+          "mean_luminance": 55.489,
+          "luminance_stddev": 42.951,
+          "fraction_luminance_0_to_15": 0.16674,
+          "path": "DBP50/MAP08/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 21.773,
+        "fraction_pixels_changed": 0.97802,
+        "fraction_pixels_max_channel_delta_over_8": 0.66147,
+        "max_channel_delta": 175
+      }
+    },
+    {
+      "campaign": "DBP50",
+      "map": "MAP09",
+      "map_title": "Life After People",
+      "number": 1,
+      "label": "Demon in the hedge maze",
+      "camera": {
+        "x": 963,
+        "y": 1568,
+        "yaw": 187.0,
+        "pitch": -1.0
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "61ced3f563350e16fc7cbb70271afe5d5bd885399c59801f7b536e3981d0ecb2",
+          "mean_luminance": 43.957,
+          "luminance_stddev": 30.723,
+          "fraction_luminance_0_to_15": 0.13451,
+          "path": "DBP50/MAP09/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "7ab975378c8d89fcf142e30a1b654e80a546a0762cd910e1d89cfd714af254a3",
+          "mean_luminance": 46.119,
+          "luminance_stddev": 30.229,
+          "fraction_luminance_0_to_15": 0.11118,
+          "path": "DBP50/MAP09/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 7.948,
+        "fraction_pixels_changed": 0.80792,
+        "fraction_pixels_max_channel_delta_over_8": 0.2678,
+        "max_channel_delta": 118
+      }
+    },
+    {
+      "campaign": "DBP50",
+      "map": "MAP10",
+      "map_title": "Milne",
+      "number": 1,
+      "label": "Revenant and monsters in the parking garage",
+      "camera": {
+        "x": 1856,
+        "y": 433,
+        "yaw": 97.0,
+        "pitch": 1.99
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "f4136945c1db7e4ac81cf0e9d90c8169f6675c77cafdb33342b83fd1d9ce8e9b",
+          "mean_luminance": 25.51,
+          "luminance_stddev": 16.095,
+          "fraction_luminance_0_to_15": 0.26181,
+          "path": "DBP50/MAP10/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "cc114f3d117ce8881c55f59e9e38d0d4306e7f176f7610b875f625d7f5d27a2b",
+          "mean_luminance": 30.768,
+          "luminance_stddev": 19.753,
+          "fraction_luminance_0_to_15": 0.19107,
+          "path": "DBP50/MAP10/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 5.965,
+        "fraction_pixels_changed": 0.94031,
+        "fraction_pixels_max_channel_delta_over_8": 0.18008,
+        "max_channel_delta": 159
+      }
+    },
+    {
+      "campaign": "DBP50",
+      "map": "MAP11",
+      "map_title": "Phosphorwire",
+      "number": 1,
+      "label": "Guards in the fluorescent service passage",
+      "camera": {
+        "x": 16,
+        "y": 483,
+        "yaw": 337.04,
+        "pitch": 2.76
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "2ae5a15e520ce4f455179dd29b9d908e4f24c0a7ca9830a03d17a7a5ccce3bfe",
+          "mean_luminance": 16.291,
+          "luminance_stddev": 17.927,
+          "fraction_luminance_0_to_15": 0.62765,
+          "path": "DBP50/MAP11/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "07b9949ff1c8e7e952efb65191990894cb920e4f92fa4e6e5f3510b31a2dd00e",
+          "mean_luminance": 21.763,
+          "luminance_stddev": 20.938,
+          "fraction_luminance_0_to_15": 0.52032,
+          "path": "DBP50/MAP11/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 6.216,
+        "fraction_pixels_changed": 0.96104,
+        "fraction_pixels_max_channel_delta_over_8": 0.20729,
+        "max_channel_delta": 181
+      }
+    },
+    {
+      "campaign": "DBP50",
+      "map": "MAP12",
+      "map_title": "50% Pork, 50% Tapeworms",
+      "number": 1,
+      "label": "Revenant on the timber floor",
+      "camera": {
+        "x": 96,
+        "y": 288,
+        "yaw": 180,
+        "pitch": 4.0
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "d7f08e7451db1498c542179a17d3d3d9b71d160fdc2514072c82e9943686a28d",
+          "mean_luminance": 47.697,
+          "luminance_stddev": 28.736,
+          "fraction_luminance_0_to_15": 0.04962,
+          "path": "DBP50/MAP12/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "087d17f48e2d97a6c514def29401813b90d645eed3824401c7de84ea7846443a",
+          "mean_luminance": 58.365,
+          "luminance_stddev": 32.172,
+          "fraction_luminance_0_to_15": 0.02163,
+          "path": "DBP50/MAP12/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 10.836,
+        "fraction_pixels_changed": 0.99308,
+        "fraction_pixels_max_channel_delta_over_8": 0.60654,
+        "max_channel_delta": 119
+      }
+    },
+    {
+      "campaign": "DBP50",
+      "map": "MAP13",
+      "map_title": "Depot",
+      "number": 1,
+      "label": "Cacodemon at the vine-covered corner",
+      "camera": {
+        "x": 7885,
+        "y": -1392,
+        "yaw": 330.0,
+        "pitch": 4.0
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "c30caa044898f144bfdf1cbc7432d48f89083b1b63698b4e43b1a9fff63e59a8",
+          "mean_luminance": 17.578,
+          "luminance_stddev": 9.773,
+          "fraction_luminance_0_to_15": 0.40293,
+          "path": "DBP50/MAP13/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "aaecc501acf7206f94cf26521774ff0b0a8e9461c6366d363aaab67ce0005d2e",
+          "mean_luminance": 30.899,
+          "luminance_stddev": 17.383,
+          "fraction_luminance_0_to_15": 0.15194,
+          "path": "DBP50/MAP13/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 12.655,
+        "fraction_pixels_changed": 0.9929,
+        "fraction_pixels_max_channel_delta_over_8": 0.43334,
+        "max_channel_delta": 169
+      }
+    },
+    {
+      "campaign": "DBP50",
+      "map": "MAP14",
+      "map_title": "Walled Garden",
+      "number": 1,
+      "label": "Arch-vile in the shadowed hall",
+      "camera": {
+        "x": -672,
+        "y": 1195,
+        "yaw": 216.96,
+        "pitch": 1.04
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "96c3fa8d6cb88d9969c348187fdf472df372a41c78cd10fbf6b2914d29c13149",
+          "mean_luminance": 3.225,
+          "luminance_stddev": 4.483,
+          "fraction_luminance_0_to_15": 0.97147,
+          "path": "DBP50/MAP14/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "5680e8e2a9c68796819b84ec8e61ef2d572f916038a4a13bb33ce37f9cf89229",
+          "mean_luminance": 8.922,
+          "luminance_stddev": 13.694,
+          "fraction_luminance_0_to_15": 0.81864,
+          "path": "DBP50/MAP14/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 5.302,
+        "fraction_pixels_changed": 0.51375,
+        "fraction_pixels_max_channel_delta_over_8": 0.19431,
+        "max_channel_delta": 137
+      }
+    },
+    {
+      "campaign": "DBP50",
+      "map": "MAP14",
+      "map_title": "Walled Garden",
+      "number": 2,
+      "label": "Imps behind the barrel line",
+      "camera": {
+        "x": 1935,
+        "y": -227,
+        "yaw": 277.0,
+        "pitch": 1.84
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "d90e918f812642d23afca6cdd11be7b5107c8e87221e27fefa7b463c00326b4d",
+          "mean_luminance": 66.805,
+          "luminance_stddev": 42.6,
+          "fraction_luminance_0_to_15": 0.04249,
+          "path": "DBP50/MAP14/02-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "69f40772f552692aee1a8fdeedeffd20b8617051c4450b697f0257bf89cf8a91",
+          "mean_luminance": 72.086,
+          "luminance_stddev": 45.972,
+          "fraction_luminance_0_to_15": 0.04099,
+          "path": "DBP50/MAP14/02-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 4.42,
+        "fraction_pixels_changed": 0.66889,
+        "fraction_pixels_max_channel_delta_over_8": 0.23171,
+        "max_channel_delta": 72
+      }
+    },
+    {
+      "campaign": "DBP50",
+      "map": "MAP15",
+      "map_title": "Flood Skinny Dipper",
+      "number": 1,
+      "label": "Cyberdemon in the red and blue chamber",
+      "camera": {
+        "x": 8502,
+        "y": -8164,
+        "yaw": 66.89,
+        "pitch": -10.83
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "eaeb9e35688dfb58391fb59fd59ab04470d46ceeeb867f143c1cfe36214c2bc0",
+          "mean_luminance": 30.783,
+          "luminance_stddev": 15.227,
+          "fraction_luminance_0_to_15": 0.11123,
+          "path": "DBP50/MAP15/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "0e28208f03ff90604a510defdfbe8ae7fd124b2ee8cd741241d674c1d0425ab6",
+          "mean_luminance": 25.713,
+          "luminance_stddev": 16.53,
+          "fraction_luminance_0_to_15": 0.16726,
+          "path": "DBP50/MAP15/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 9.002,
+        "fraction_pixels_changed": 0.989,
+        "fraction_pixels_max_channel_delta_over_8": 0.78692,
+        "max_channel_delta": 216
+      }
+    },
+    {
+      "campaign": "DBP50",
+      "map": "MAP15",
+      "map_title": "Flood Skinny Dipper",
+      "number": 2,
+      "label": "Guard in the green concrete passage",
+      "camera": {
+        "x": -1728,
+        "y": 32,
+        "yaw": 180,
+        "pitch": 4.0
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "331dfc718577a33b6376b5ce3e54d19beb5c897dde5d14926e7a3e8df062bf84",
+          "mean_luminance": 16.347,
+          "luminance_stddev": 11.221,
+          "fraction_luminance_0_to_15": 0.45793,
+          "path": "DBP50/MAP15/02-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "49cb41a3e40a531f2a844262d5afd3b64e9dbf4f84109861f630e55cfc7a080d",
+          "mean_luminance": 29.402,
+          "luminance_stddev": 17.621,
+          "fraction_luminance_0_to_15": 0.19029,
+          "path": "DBP50/MAP15/02-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 12.538,
+        "fraction_pixels_changed": 0.9976,
+        "fraction_pixels_max_channel_delta_over_8": 0.7527,
+        "max_channel_delta": 228
+      }
+    },
+    {
+      "campaign": "DBP50",
+      "map": "MAP16",
+      "map_title": "Credits",
+      "number": 1,
+      "label": "Burning barrels in the overgrown courtyard",
+      "camera": {
+        "x": -1272,
+        "y": 1422,
+        "yaw": 127.11,
+        "pitch": 1.99
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "eea33c4d6459f863769a1898302d1289bc2bf1470cf4b486c32d310472e2609c",
+          "mean_luminance": 41.8,
+          "luminance_stddev": 28.214,
+          "fraction_luminance_0_to_15": 0.07788,
+          "path": "DBP50/MAP16/01-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "8959ffce00d622d2011128f37cfecbf275b8b12465eef8eecfe941391a09d8c4",
+          "mean_luminance": 56.773,
+          "luminance_stddev": 36.948,
+          "fraction_luminance_0_to_15": 0.05132,
+          "path": "DBP50/MAP16/01-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 13.718,
+        "fraction_pixels_changed": 0.97495,
+        "fraction_pixels_max_channel_delta_over_8": 0.54713,
+        "max_channel_delta": 111
+      }
+    },
+    {
+      "campaign": "DBP50",
+      "map": "MAP16",
+      "map_title": "Credits",
+      "number": 2,
+      "label": "Imp outside the credits room",
+      "camera": {
+        "x": 64,
+        "y": 1568,
+        "yaw": 180,
+        "pitch": 4.0
+      },
+      "lift": 0,
+      "flashlight": true,
+      "frames": {
+        "stock": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "2e228254fa3caa4324dc1d85d595d9cd0420f02519d71083ba46b791c0cdb731",
+          "mean_luminance": 17.008,
+          "luminance_stddev": 11.9,
+          "fraction_luminance_0_to_15": 0.53274,
+          "path": "DBP50/MAP16/02-stock.png"
+        },
+        "2oo3": {
+          "size": [
+            1920,
+            1080
+          ],
+          "decoded_rgb_sha256": "8d9c8ed09c7274efbd1940387847ea8e0a3668ed6a0f9b429f47497ec260091e",
+          "mean_luminance": 21.118,
+          "luminance_stddev": 16.506,
+          "fraction_luminance_0_to_15": 0.3535,
+          "path": "DBP50/MAP16/02-2oo3.png"
+        }
+      },
+      "difference": {
+        "mean_absolute_rgb_delta": 4.244,
+        "fraction_pixels_changed": 0.93615,
+        "fraction_pixels_max_channel_delta_over_8": 0.14336,
+        "max_channel_delta": 107
+      }
+    }
+  ]
+}

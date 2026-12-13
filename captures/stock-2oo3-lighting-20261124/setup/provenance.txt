@@ -1,0 +1,41 @@
+Stock versus Doom2OO3 lighting captures
+24 November 2026
+
+Coverage
+  Doom II MAP01–MAP32, including both secret maps.
+  DBP50 MAP01–MAP16, including the credits map.
+  Each scene uses the same map, RNG seed, camera position and angles.
+  The camera pack freezes actors at their native map positions at level
+  tic 3. The run receipts record pose transitions for alternate angles.
+  See selected-scenes.json for the poses.
+
+2oo3
+  The 21 November test build, clean merged master d50d6b6b2.
+  Executable at build/merged-master-capture-source/build/windows/RelWithDebInfo/vkdoom.exe
+  Saved profile at captures/doom2oo3-evaluation-lighting-final-20261121-01/profiles/evaluation-build-source.ini
+  The supplied Doom II or DBP50 NormalPBR and SpritePBR-v2 packages
+  and the Local-Flashlight package are mounted. Scenes marked
+  “2oo3 flashlight on” use the beam parameters in the saved profile.
+  The profile combines sector lighting with local dynamic lights.
+  The capture copies of the world PBR packs remove seven sky material
+  entries to route the original painted skies through the sky renderer.
+
+Stock
+  Upstream VKDoom 09634479ab5bf9adf691074fffe85a006a398cd0, the test
+  build’s upstream revision. Uses the prior stock-assets/sector-lighting
+  profile (vanillalike.ini) with legacy lighting and the original materials.
+
+Capture
+  Both use the same Doom II v1.9 IWAD and, for DBP50, the same DBP50.wad.
+  Native Vulkan on the NVIDIA GeForce GTX 1650 SUPER.
+  Presentation uses 1920 × 1080 and hides the HUD, weapon, crosshair,
+  and notifications on both sides. The capture uses isolated INIs and saves.
+  Final captures retain the test profile’s lighting and material controls.
+  A capture-only ZScript package stages the camera in the original WAD geometry.
+
+Reproduce from the repository on this machine
+  Python 3 with Pillow is required for capture verification and the gallery.
+  py captures/stock-2oo3-lighting-20261124/setup/capture.py --phase final --scenes captures/stock-2oo3-lighting-20261124/setup/selected-scenes.json
+  py captures/stock-2oo3-lighting-20261124/setup/gallery.py --size 1920 1080
+
+  Final launch arguments, engine logs and camera receipts are in setup/runs/final.

@@ -1,0 +1,30 @@
+{
+  "DoomII": {
+    "MAP19": [
+      {
+        "x": -707,
+        "y": 1875,
+        "yaw": 157.03,
+        "pitch": -0.26,
+        "label": "Blue torch reflections across the pool",
+        "flashlight": true,
+        "scout_number": 3,
+        "map_title": "The Citadel"
+      }
+    ]
+  },
+  "DBP50": {
+    "MAP03": [
+      {
+        "x": 5220,
+        "y": -6790,
+        "yaw": 217.11,
+        "pitch": 0.5,
+        "label": "Arachnotron in the overgrown street",
+        "flashlight": true,
+        "scout_number": 1,
+        "map_title": "Concrete Jungle"
+      }
+    ]
+  }
+}

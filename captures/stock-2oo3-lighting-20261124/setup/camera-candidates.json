@@ -1,0 +1,1110 @@
+{
+  "DoomII": {
+    "MAP01": [
+      {
+        "x": 381,
+        "y": 1110,
+        "yaw": 90,
+        "pitch": -14,
+        "label": "TEKGREN5 corridor strips"
+      },
+      {
+        "x": -16,
+        "y": 1136,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Zombieman in native map"
+      },
+      {
+        "x": 314,
+        "y": 372,
+        "yaw": 246.89,
+        "pitch": 3.48,
+        "label": "imp under surrounding light"
+      }
+    ],
+    "MAP02": [
+      {
+        "x": 1817,
+        "y": 1082,
+        "yaw": 180,
+        "pitch": -12,
+        "label": "FLAT2 ceiling lamp"
+      },
+      {
+        "x": 1152,
+        "y": 1488,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Zombieman in native map"
+      },
+      {
+        "x": 932,
+        "y": 634,
+        "yaw": 217.11,
+        "pitch": 8.41,
+        "label": "demon under surrounding light"
+      }
+    ],
+    "MAP03": [
+      {
+        "x": 3444,
+        "y": 3555,
+        "yaw": 268,
+        "pitch": -47,
+        "label": "blue torch"
+      },
+      {
+        "x": 2480,
+        "y": 3616,
+        "yaw": 270,
+        "pitch": 4.0,
+        "label": "Doom Imp in native map"
+      },
+      {
+        "x": 3222,
+        "y": 3440,
+        "yaw": 7.0,
+        "pitch": -5.24,
+        "label": "blue torch"
+      }
+    ],
+    "MAP04": [
+      {
+        "x": -525,
+        "y": 1660,
+        "yaw": 182,
+        "pitch": -3,
+        "label": "LITE5"
+      },
+      {
+        "x": -672,
+        "y": 1152,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Shotgun Guy in native map"
+      },
+      {
+        "x": -979,
+        "y": 352,
+        "yaw": 7.0,
+        "pitch": 3.48,
+        "label": "imp under surrounding light"
+      }
+    ],
+    "MAP05": [
+      {
+        "x": 242,
+        "y": 142,
+        "yaw": 99,
+        "pitch": -14,
+        "label": "red torch"
+      },
+      {
+        "x": 384,
+        "y": -144,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Doom Imp in native map"
+      },
+      {
+        "x": -141,
+        "y": 67,
+        "yaw": 67.03,
+        "pitch": -9.38,
+        "label": "red torch"
+      }
+    ],
+    "MAP06": [
+      {
+        "x": 1229,
+        "y": 623,
+        "yaw": 18,
+        "pitch": -10,
+        "label": "CEIL1_2"
+      },
+      {
+        "x": 1248,
+        "y": 1200,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Doom Imp in native map"
+      },
+      {
+        "x": 1184,
+        "y": 854,
+        "yaw": 277.0,
+        "pitch": -6.19,
+        "label": "tech lamp"
+      }
+    ],
+    "MAP07": [
+      {
+        "x": -512,
+        "y": 640,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Arachnotron in native map"
+      },
+      {
+        "x": -1782,
+        "y": 564,
+        "yaw": 157,
+        "pitch": -28,
+        "label": "EXITSIGN"
+      },
+      {
+        "x": 243,
+        "y": -195,
+        "yaw": 306.97,
+        "pitch": -0.79,
+        "label": "arachnotron under surrounding light"
+      }
+    ],
+    "MAP08": [
+      {
+        "x": 2293,
+        "y": 2571,
+        "yaw": 338,
+        "pitch": 11,
+        "label": "candlestick"
+      },
+      {
+        "x": 3296,
+        "y": 2688,
+        "yaw": 270,
+        "pitch": 4.0,
+        "label": "Demon in native map"
+      },
+      {
+        "x": 1229,
+        "y": 2016,
+        "yaw": 7.0,
+        "pitch": -10.83,
+        "label": "Cyberdemon under surrounding light"
+      }
+    ],
+    "MAP09": [
+      {
+        "x": 276,
+        "y": 846,
+        "yaw": 84,
+        "pitch": -6,
+        "label": "blue torch"
+      },
+      {
+        "x": 272,
+        "y": 1523,
+        "yaw": 240.0,
+        "pitch": 4.0,
+        "label": "Cacodemon in native map"
+      },
+      {
+        "x": 454,
+        "y": 960,
+        "yaw": 187.0,
+        "pitch": -6.87,
+        "label": "blue torch"
+      }
+    ],
+    "MAP10": [
+      {
+        "x": -1279,
+        "y": 2103,
+        "yaw": 34,
+        "pitch": -34,
+        "label": "TEKGREN5"
+      },
+      {
+        "x": -608,
+        "y": -800,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Doom Imp in native map"
+      },
+      {
+        "x": -1261,
+        "y": -1696,
+        "yaw": 187.0,
+        "pitch": -10.83,
+        "label": "Cyberdemon under surrounding light"
+      }
+    ],
+    "MAP11": [
+      {
+        "x": 557,
+        "y": 341,
+        "yaw": 31,
+        "pitch": 2,
+        "label": "short red torch"
+      },
+      {
+        "x": 1600,
+        "y": 1216,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Doom Imp in native map"
+      },
+      {
+        "x": 1552,
+        "y": 1370,
+        "yaw": 277.0,
+        "pitch": -5.24,
+        "label": "green torch"
+      }
+    ],
+    "MAP12": [
+      {
+        "x": 498,
+        "y": 2238,
+        "yaw": 253,
+        "pitch": -6,
+        "label": "green torch"
+      },
+      {
+        "x": 1280,
+        "y": 1344,
+        "yaw": 90,
+        "pitch": 4.0,
+        "label": "Doom Imp in native map"
+      },
+      {
+        "x": 653,
+        "y": 2019,
+        "yaw": 157.03,
+        "pitch": -5.24,
+        "label": "green torch"
+      }
+    ],
+    "MAP13": [
+      {
+        "x": 1440,
+        "y": -2410,
+        "yaw": 262,
+        "pitch": 18,
+        "label": "LAVA4"
+      },
+      {
+        "x": 1536,
+        "y": -1088,
+        "yaw": 270,
+        "pitch": 4.0,
+        "label": "Cacodemon in native map"
+      },
+      {
+        "x": -547,
+        "y": -1267,
+        "yaw": 216.97,
+        "pitch": -16.84,
+        "label": "cacodemon under surrounding light"
+      }
+    ],
+    "MAP14": [
+      {
+        "x": 285,
+        "y": 252,
+        "yaw": 162,
+        "pitch": -38,
+        "label": "short red torch"
+      },
+      {
+        "x": -352,
+        "y": -448,
+        "yaw": 90,
+        "pitch": 4.0,
+        "label": "Chaingun Guy in native map"
+      },
+      {
+        "x": 227,
+        "y": 45,
+        "yaw": 306.97,
+        "pitch": -5.24,
+        "label": "blue torch"
+      }
+    ],
+    "MAP15": [
+      {
+        "x": -350,
+        "y": 606,
+        "yaw": 83,
+        "pitch": -13,
+        "label": "TLITE6_6"
+      },
+      {
+        "x": 1200,
+        "y": -573,
+        "yaw": 240.0,
+        "pitch": 4.0,
+        "label": "Doom Imp in native map"
+      },
+      {
+        "x": 1597,
+        "y": -3187,
+        "yaw": 247.03,
+        "pitch": -5.24,
+        "label": "blue torch"
+      }
+    ],
+    "MAP16": [
+      {
+        "x": 271,
+        "y": 335,
+        "yaw": 45,
+        "pitch": 2,
+        "label": "short green torch"
+      },
+      {
+        "x": -128,
+        "y": -464,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Doom Imp in native map"
+      },
+      {
+        "x": 666,
+        "y": 68,
+        "yaw": 246.89,
+        "pitch": 1.99,
+        "label": "revenant under surrounding light"
+      }
+    ],
+    "MAP17": [
+      {
+        "x": -1805,
+        "y": -3764,
+        "yaw": 307,
+        "pitch": 2,
+        "label": "LITE3"
+      },
+      {
+        "x": -1216,
+        "y": -3360,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Doom Imp in native map"
+      },
+      {
+        "x": -1856,
+        "y": -1594,
+        "yaw": 97.0,
+        "pitch": -5.24,
+        "label": "red torch"
+      }
+    ],
+    "MAP18": [
+      {
+        "x": -1497,
+        "y": -851,
+        "yaw": 154,
+        "pitch": -25,
+        "label": "EXITSIGN"
+      },
+      {
+        "x": 1488,
+        "y": -304,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Demon in native map"
+      },
+      {
+        "x": -1565,
+        "y": -1107,
+        "yaw": 337.03,
+        "pitch": 1.84,
+        "label": "imp under surrounding light"
+      }
+    ],
+    "MAP19": [
+      {
+        "x": 512,
+        "y": -2063,
+        "yaw": 74,
+        "pitch": 2,
+        "label": "short red torch"
+      },
+      {
+        "x": 720,
+        "y": -1648,
+        "yaw": 270,
+        "pitch": 4.0,
+        "label": "Doom Imp in native map"
+      },
+      {
+        "x": -707,
+        "y": 1875,
+        "yaw": 157.03,
+        "pitch": -0.26,
+        "label": "short blue torch"
+      }
+    ],
+    "MAP20": [
+      {
+        "x": 2219,
+        "y": -3863,
+        "yaw": 131,
+        "pitch": -6,
+        "label": "red torch"
+      },
+      {
+        "x": 2528,
+        "y": -2688,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Cyberdemon in native map"
+      },
+      {
+        "x": 2170,
+        "y": -3776,
+        "yaw": 7.0,
+        "pitch": -6.87,
+        "label": "red torch"
+      }
+    ],
+    "MAP21": [
+      {
+        "x": 3696,
+        "y": 5248,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Shotgun Guy in native map"
+      },
+      {
+        "x": 4224,
+        "y": 3360,
+        "yaw": 90,
+        "pitch": 3,
+        "label": "player start / dark control"
+      },
+      {
+        "x": 3126,
+        "y": 3884,
+        "yaw": 66.89,
+        "pitch": 3.48,
+        "label": "imp under surrounding light"
+      }
+    ],
+    "MAP22": [
+      {
+        "x": -661,
+        "y": -94,
+        "yaw": 264,
+        "pitch": -17,
+        "label": "red torch"
+      },
+      {
+        "x": 928,
+        "y": 640,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Chaingun Guy in native map"
+      },
+      {
+        "x": -499,
+        "y": -19,
+        "yaw": 247.03,
+        "pitch": -11.41,
+        "label": "red torch"
+      }
+    ],
+    "MAP23": [
+      {
+        "x": -489,
+        "y": 1915,
+        "yaw": 119,
+        "pitch": 2,
+        "label": "burning barrel"
+      },
+      {
+        "x": -203,
+        "y": 1980,
+        "yaw": 251,
+        "pitch": -36,
+        "label": "TLITE6_6"
+      },
+      {
+        "x": -160,
+        "y": 2144,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Fatso in native map"
+      }
+    ],
+    "MAP24": [
+      {
+        "x": 173,
+        "y": -2055,
+        "yaw": 64,
+        "pitch": -36,
+        "label": "TLITE6_4"
+      },
+      {
+        "x": -560,
+        "y": -3565,
+        "yaw": 240.0,
+        "pitch": 4.0,
+        "label": "Cacodemon in native map"
+      },
+      {
+        "x": -1980,
+        "y": -2790,
+        "yaw": 217.11,
+        "pitch": 4.47,
+        "label": "demon under surrounding light"
+      }
+    ],
+    "MAP25": [
+      {
+        "x": -848,
+        "y": 508,
+        "yaw": 346,
+        "pitch": 11,
+        "label": "candlestick"
+      },
+      {
+        "x": 1056,
+        "y": -2464,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Pain Elemental in native map"
+      },
+      {
+        "x": 1875,
+        "y": 1661,
+        "yaw": 337.03,
+        "pitch": -5.24,
+        "label": "red torch"
+      }
+    ],
+    "MAP26": [
+      {
+        "x": -90,
+        "y": -5,
+        "yaw": 291,
+        "pitch": -17,
+        "label": "TLITE6_6"
+      },
+      {
+        "x": -160,
+        "y": -320,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Doom Imp in native map"
+      },
+      {
+        "x": -288,
+        "y": 86,
+        "yaw": 277.0,
+        "pitch": -2.07,
+        "label": "mancubus under surrounding light"
+      }
+    ],
+    "MAP27": [
+      {
+        "x": -575,
+        "y": -2098,
+        "yaw": 322,
+        "pitch": -23,
+        "label": "BRICKLIT"
+      },
+      {
+        "x": -832,
+        "y": -544,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Spectre in native map"
+      },
+      {
+        "x": 470,
+        "y": -2064,
+        "yaw": 7.0,
+        "pitch": -5.24,
+        "label": "blue torch"
+      }
+    ],
+    "MAP28": [
+      {
+        "x": 175,
+        "y": -81,
+        "yaw": 45,
+        "pitch": -6,
+        "label": "red torch"
+      },
+      {
+        "x": -192,
+        "y": -1568,
+        "yaw": 270,
+        "pitch": 4.0,
+        "label": "Demon in native map"
+      },
+      {
+        "x": 282,
+        "y": -192,
+        "yaw": 187.0,
+        "pitch": -5.24,
+        "label": "red torch"
+      }
+    ],
+    "MAP29": [
+      {
+        "x": 1155,
+        "y": 363,
+        "yaw": 239,
+        "pitch": 2,
+        "label": "LITE5"
+      },
+      {
+        "x": 272,
+        "y": 2301,
+        "yaw": 120.0,
+        "pitch": 4.0,
+        "label": "Cacodemon in native map"
+      },
+      {
+        "x": 323,
+        "y": 563,
+        "yaw": 67.03,
+        "pitch": -9.38,
+        "label": "red torch"
+      }
+    ],
+    "MAP30": [
+      {
+        "x": 2880,
+        "y": 720,
+        "yaw": 90,
+        "pitch": -31,
+        "label": "Icon of Sin face over the arena"
+      },
+      {
+        "x": 2848,
+        "y": -928,
+        "yaw": 90,
+        "pitch": 3,
+        "label": "player start / dark control"
+      },
+      {
+        "x": 2995,
+        "y": 1312,
+        "yaw": 187.0,
+        "pitch": 1.99,
+        "label": "revenant under surrounding light"
+      }
+    ],
+    "MAP31": [
+      {
+        "x": 1643,
+        "y": -1275,
+        "yaw": 236,
+        "pitch": -8,
+        "label": "FIREBLU2"
+      },
+      {
+        "x": -448,
+        "y": -2464,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Wolfenstein SS in native map"
+      },
+      {
+        "x": -3940,
+        "y": 3450,
+        "yaw": 336.89,
+        "pitch": -9.87,
+        "label": "green torch"
+      }
+    ],
+    "MAP32": [
+      {
+        "x": -26,
+        "y": 2331,
+        "yaw": 221,
+        "pitch": -36,
+        "label": "TLITE6_5"
+      },
+      {
+        "x": 544,
+        "y": 7040,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Cyberdemon in native map"
+      },
+      {
+        "x": 208,
+        "y": 3795,
+        "yaw": 216.96,
+        "pitch": -6.87,
+        "label": "blue torch"
+      }
+    ]
+  },
+  "DBP50": {
+    "MAP01": [
+      {
+        "x": -2883,
+        "y": 3539,
+        "yaw": 157.03,
+        "pitch": 1.05,
+        "label": "revenant under surrounding light"
+      },
+      {
+        "x": -2883,
+        "y": 3347,
+        "yaw": 157.03,
+        "pitch": 1.05,
+        "label": "revenant under surrounding light"
+      },
+      {
+        "x": -3040,
+        "y": 3712,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Shotgun Guy in native map"
+      }
+    ],
+    "MAP02": [
+      {
+        "x": -435,
+        "y": 1251,
+        "yaw": 126.97,
+        "pitch": 3.15,
+        "label": "burning barrel"
+      },
+      {
+        "x": -653,
+        "y": 1629,
+        "yaw": 306.97,
+        "pitch": 3.15,
+        "label": "burning barrel"
+      },
+      {
+        "x": -256,
+        "y": -88,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Doom Imp in native map"
+      }
+    ],
+    "MAP03": [
+      {
+        "x": 5220,
+        "y": -6790,
+        "yaw": 217.11,
+        "pitch": 0.5,
+        "label": "arachnotron under surrounding light"
+      },
+      {
+        "x": 4064,
+        "y": -6074,
+        "yaw": 97.0,
+        "pitch": -0.53,
+        "label": "Baron of Hell under surrounding light"
+      },
+      {
+        "x": 2904,
+        "y": -10517,
+        "yaw": 240.0,
+        "pitch": 4.0,
+        "label": "Archvile in native map"
+      }
+    ],
+    "MAP04": [
+      {
+        "x": 407,
+        "y": -260,
+        "yaw": 187.0,
+        "pitch": 1.99,
+        "label": "burning barrel"
+      },
+      {
+        "x": 192,
+        "y": -318,
+        "yaw": 37.11,
+        "pitch": 1.99,
+        "label": "burning barrel"
+      },
+      {
+        "x": 929,
+        "y": 62,
+        "yaw": 0,
+        "pitch": 4.0,
+        "label": "Zombieman in native map"
+      }
+    ],
+    "MAP05": [
+      {
+        "x": 3837,
+        "y": -4240,
+        "yaw": 67.04,
+        "pitch": -0.35,
+        "label": "Hell knight under surrounding light"
+      },
+      {
+        "x": 4064,
+        "y": -4179,
+        "yaw": 157.04,
+        "pitch": -0.35,
+        "label": "Hell knight under surrounding light"
+      },
+      {
+        "x": 6480,
+        "y": -5888,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Shotgun Guy in native map"
+      }
+    ],
+    "MAP06": [
+      {
+        "x": 437,
+        "y": 341,
+        "yaw": 216.97,
+        "pitch": 3.15,
+        "label": "burning barrel"
+      },
+      {
+        "x": -531,
+        "y": 1024,
+        "yaw": 7.0,
+        "pitch": 1.99,
+        "label": "burning barrel"
+      },
+      {
+        "x": -587,
+        "y": -72,
+        "yaw": 30.0,
+        "pitch": 4.0,
+        "label": "Zombieman in native map"
+      }
+    ],
+    "MAP07": [
+      {
+        "x": -952,
+        "y": 566,
+        "yaw": 97.0,
+        "pitch": 1.05,
+        "label": "burning barrel"
+      },
+      {
+        "x": -1141,
+        "y": 675,
+        "yaw": 36.97,
+        "pitch": 0.79,
+        "label": "burning barrel"
+      },
+      {
+        "x": -1048,
+        "y": 656,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Hell Knight in native map"
+      }
+    ],
+    "MAP08": [
+      {
+        "x": 3438,
+        "y": -453,
+        "yaw": 66.89,
+        "pitch": 1.99,
+        "label": "burning barrel"
+      },
+      {
+        "x": 3340,
+        "y": -230,
+        "yaw": 336.89,
+        "pitch": 1.99,
+        "label": "burning barrel"
+      },
+      {
+        "x": 976,
+        "y": -1584,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Doom Imp in native map"
+      }
+    ],
+    "MAP09": [
+      {
+        "x": 963,
+        "y": 1568,
+        "yaw": 187.0,
+        "pitch": -1.0,
+        "label": "Baron of Hell under surrounding light"
+      },
+      {
+        "x": 733,
+        "y": 1568,
+        "yaw": 7.0,
+        "pitch": -1.0,
+        "label": "Baron of Hell under surrounding light"
+      },
+      {
+        "x": 1488,
+        "y": 1344,
+        "yaw": 90,
+        "pitch": 4.0,
+        "label": "Revenant in native map"
+      }
+    ],
+    "MAP10": [
+      {
+        "x": 2045,
+        "y": 657,
+        "yaw": 216.97,
+        "pitch": 1.05,
+        "label": "revenant under surrounding light"
+      },
+      {
+        "x": 1856,
+        "y": 433,
+        "yaw": 97.0,
+        "pitch": 1.99,
+        "label": "revenant under surrounding light"
+      },
+      {
+        "x": 372,
+        "y": -280,
+        "yaw": 90,
+        "pitch": 4.0,
+        "label": "Shotgun Guy in native map"
+      }
+    ],
+    "MAP11": [
+      {
+        "x": -595,
+        "y": 413,
+        "yaw": 247.03,
+        "pitch": 6.28,
+        "label": "SS guard under surrounding light"
+      },
+      {
+        "x": 16,
+        "y": 483,
+        "yaw": 337.04,
+        "pitch": 2.76,
+        "label": "shotgun guard under surrounding light"
+      },
+      {
+        "x": 128,
+        "y": 64,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Shotgun Guy in native map"
+      }
+    ],
+    "MAP12": [
+      {
+        "x": -125,
+        "y": 243,
+        "yaw": 67.03,
+        "pitch": -0.26,
+        "label": "short red torch"
+      },
+      {
+        "x": -16,
+        "y": 650,
+        "yaw": 277.0,
+        "pitch": -0.26,
+        "label": "short red torch"
+      },
+      {
+        "x": 96,
+        "y": 288,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Revenant in native map"
+      }
+    ],
+    "MAP13": [
+      {
+        "x": 5114,
+        "y": 160,
+        "yaw": 187.0,
+        "pitch": -5.76,
+        "label": "Cyberdemon under surrounding light"
+      },
+      {
+        "x": 4678,
+        "y": 160,
+        "yaw": 7.0,
+        "pitch": -5.76,
+        "label": "Cyberdemon under surrounding light"
+      },
+      {
+        "x": 7885,
+        "y": -1392,
+        "yaw": 330.0,
+        "pitch": 4.0,
+        "label": "Cacodemon in native map"
+      }
+    ],
+    "MAP14": [
+      {
+        "x": -672,
+        "y": 1195,
+        "yaw": 216.96,
+        "pitch": 1.04,
+        "label": "Arch-vile under surrounding light"
+      },
+      {
+        "x": 1935,
+        "y": -227,
+        "yaw": 277.0,
+        "pitch": 1.84,
+        "label": "imp under surrounding light"
+      },
+      {
+        "x": 1887,
+        "y": -745,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Hell Knight in native map"
+      }
+    ],
+    "MAP15": [
+      {
+        "x": 8502,
+        "y": -8164,
+        "yaw": 66.89,
+        "pitch": -10.83,
+        "label": "Cyberdemon under surrounding light"
+      },
+      {
+        "x": 8560,
+        "y": -7949,
+        "yaw": 277.0,
+        "pitch": -10.83,
+        "label": "Cyberdemon under surrounding light"
+      },
+      {
+        "x": -1728,
+        "y": 32,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Zombieman in native map"
+      }
+    ],
+    "MAP16": [
+      {
+        "x": -1272,
+        "y": 1422,
+        "yaw": 127.11,
+        "pitch": 1.99,
+        "label": "burning barrel"
+      },
+      {
+        "x": -1330,
+        "y": 1740,
+        "yaw": 277.0,
+        "pitch": 1.05,
+        "label": "burning barrel"
+      },
+      {
+        "x": 64,
+        "y": 1568,
+        "yaw": 180,
+        "pitch": 4.0,
+        "label": "Doom Imp in native map"
+      }
+    ]
+  }
+}
